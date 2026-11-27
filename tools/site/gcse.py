@@ -23,6 +23,25 @@ DATA={
 <p><strong>Important:</strong> completarea formularului înregistrează interesul pentru inițiativă; nu echivalează cu înscrierea la un examen GCSE disponibil. Datele sunt introduse pe formularul extern al organizatorilor. Consultă informațiile lor privind utilizarea datelor înainte de completare.</p>
 <p><a class="btn" href="{FORM}">Mergi la formularul campaniei ↗</a></p>
 <p><a href="{OFFICIAL}">Site-ul campaniei</a> · <a href="{OFFICIAL}how-you-can-help/">Cum poți ajuta</a> · <a href="{OFFICIAL}contact/">Contactează organizatorii</a></p>
+<section id="documente-finantare" aria-labelledby="finantare-title">
+<h2 id="finantare-title">Documente privind finanțarea</h2>
+<p>În răspunsul din 27 noiembrie 2026 la solicitarea nr. Lg544/32/17.11.2026, Departamentul pentru Românii de Pretutindeni (DRP) indică Beyond Romania CIC drept organizația care a derulat proiectul finanțat prin contractul nr. DRP/C/327/25.09.2026. Contractul are o valoare de <strong>461.354,00 lei</strong>. DRP a acordat un <strong>avans de 230.676,00 lei</strong> la 1 octombrie 2026.</p>
+<table>
+<caption>Bugetul aprobat conform devizului anexat la contract</caption>
+<thead><tr><th scope="col">Categorie</th><th scope="col">Sumă aprobată (lei)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Studiu de piață și cerere formală</th><td>60.857,00</td></tr>
+<tr><th scope="row">Eveniment de mobilizare comunitară</th><td>137.353,47</td></tr>
+<tr><th scope="row">Website și platformă digitală</th><td>54.453,89</td></tr>
+<tr><th scope="row">Comunicare și promovare online</th><td>126.877,28</td></tr>
+<tr><th scope="row">Management de proiect și administrare</th><td>45.360,40</td></tr>
+<tr><th scope="row">Echipamente social media</th><td>36.451,96</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td>461.354,00</td></tr></tfoot>
+</table>
+<p>DRP precizează că decontul final, înregistrat la 13 noiembrie 2026, era în lucru la data răspunsului. Documentul comunică bugetul aprobat și avansul acordat. Cheltuielile efective pe categorii, destinatarii plăților și suma finală decontată nu sunt precizate.</p>
+<p><a href="/downloads/gcse/raspuns-drp-2026-11-27.pdf">Consultă răspunsul DRP din 27 noiembrie 2026 (PDF)</a></p>
+</section>
 <h2>Surse și atribuirea inițiativei</h2>
 <ul><li><a href="https://www.facebook.com/share/p/14rqS1QWPG9/">Apelul Ambasadei pe Facebook</a> — text consultat din captura postării furnizată de cititor.</li><li><a href="{OFFICIAL}meet-the-team/">Echipa campaniei</a> și <a href="{OFFICIAL}contact/">administratorul inițiativei</a>.</li><li><a href="{FORM}">Formularul de interes</a> și <a href="{OFFICIAL}">platforma Romanian GCSE</a>.</li></ul>
 <p class="meta">Surse online consultate la 10 octombrie 2026. Actualizările și condițiile participării se verifică direct la organizatori.</p>'''),
@@ -35,6 +54,11 @@ DATA={
 <h2>How to help</h2><ol><li>Complete the organisers’ expression-of-interest form as a parent/pupil, teacher, school, community organisation or other contributor.</li><li>Describe any volunteering or practical support you can offer.</li><li>Share the original campaign information. The organisers’ participation page also links to their petition and ways to involve schools and the community.</li></ol>
 <p><strong>The form records interest, not registration for an available GCSE examination.</strong> It is hosted externally by the organisers; read their information about data use before submitting personal details.</p>
 <p><a href="{OFFICIAL}">Campaign website (Romanian)</a> · <a href="{OFFICIAL}how-you-can-help/">Ways to help</a> · <a href="{OFFICIAL}contact/">Contact the organisers</a></p>
+<section id="funding-documents" aria-labelledby="funding-title">
+<h2 id="funding-title">Funding documents</h2>
+<p>Romania’s Department for Romanians Abroad reports a grant agreement worth <strong>RON 461,354.00</strong> for the project run by Beyond Romania CIC, with an <strong>advance of RON 230,676.00</strong> on 1 October 2026. The final expenditure claim was under review when the department responded.</p>
+<p><a href="/downloads/gcse/raspuns-drp-2026-11-27.pdf">Read the department’s response of 27 November 2026 (PDF in Romanian)</a> · <a href="/proiecte/gcse-limba-romana#documente-finantare" hreflang="ro">Approved budget by category (in Romanian)</a></p>
+</section>
 <h2>Sources</h2><ul><li><a href="https://www.facebook.com/share/p/14rqS1QWPG9/">Romanian Embassy Facebook appeal</a>, read from a reader-supplied screenshot.</li><li><a href="{OFFICIAL}meet-the-team/">Campaign team</a> and <a href="{OFFICIAL}contact/">campaign administrator</a>.</li><li><a href="{FORM}">Expression-of-interest form</a>.</li></ul><p class="meta">Online sources checked on 10 October 2026. Check participation details and updates with the organisers.</p>''')}
 
 def card(lang):
