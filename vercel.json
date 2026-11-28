@@ -316,6 +316,10 @@
   ],
   "rewrites": [
     {
+      "source": "/audit/informatii-publice-impreuna",
+      "destination": "/audit/informatii-publice-impreuna.html"
+    },
+    {
       "source": "/audit/pnrr-tinta-443",
       "destination": "/audit/pnrr-tinta-443.html"
     },
