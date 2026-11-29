@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/initiative-cetatenesti/facem-loc-urbanizehub.html",
+      "destination": "/initiative-cetatenesti/facem-loc-urbanizehub",
+      "statusCode": 301
+    },
+    {
       "source": "/fotbal-pentru-viitor",
       "destination": "/proiecte/fotbal-pentru-viitor",
       "statusCode": 301
@@ -320,6 +325,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/initiative-cetatenesti/facem-loc-urbanizehub",
+      "destination": "/initiative-cetatenesti/facem-loc-urbanizehub.html"
+    },
     {
       "source": "/audit/informatii-publice-impreuna",
       "destination": "/audit/informatii-publice-impreuna.html"
