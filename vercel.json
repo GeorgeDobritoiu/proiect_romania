@@ -158,6 +158,11 @@
       "statusCode": 301
     },
     {
+      "source": "/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid.html",
+      "destination": "/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid",
+      "statusCode": 301
+    },
+    {
       "source": "/initiative-cetatenesti/gradini-asumate.html",
       "destination": "/initiative-cetatenesti/gradini-asumate",
       "statusCode": 301
@@ -414,6 +419,10 @@
     {
       "source": "/proiecte/hopefriday",
       "destination": "/proiecte/hopefriday.html"
+    },
+    {
+      "source": "/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid",
+      "destination": "/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid.html"
     },
     {
       "source": "/initiative-cetatenesti/gradini-asumate",
