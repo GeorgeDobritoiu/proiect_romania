@@ -12,10 +12,10 @@
     {
       "institution": "MIPE",
       "sent": "2026-11-21",
-      "registrationNumber": null,
-      "registered": null,
+      "registrationNumber": "G2026-152562/23.11.2026",
+      "registered": "2026-11-23",
       "deadline": null,
-      "status": "Trimisă",
+      "status": "Răspuns parțial primit la 09.12.2026",
       "responseUrl": null
     },
     {
@@ -32,6 +32,10 @@
     {
       "date": "2026-11-21",
       "text": "Am trimis cererile de informații către SGG, MIPE și AMEPIP."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "MIPE identifică nota-sinteză și șapte acte trimise Comisiei. Copiile nu au fost comunicate de MIPE, iar lista de verificare menționată lipsește din PDF-ul primit."
     }
   ]
 }
