@@ -3,11 +3,11 @@
     {
       "institution": "SGG",
       "sent": "2026-11-21",
-      "registrationNumber": null,
+      "registrationNumber": "15C/838/rp/2026; revenire 15C/870/rp/2026",
       "registered": null,
       "deadline": null,
-      "status": "Trimisă",
-      "responseUrl": null
+      "status": "Răspuns parțial 11.12; poziție menținută 15.12; redirecționate 21.12",
+      "responseUrl": "/downloads/foi/raspuns-sgg-2026-12-11.pdf"
     },
     {
       "institution": "MIPE",
@@ -16,16 +16,16 @@
       "registered": "2026-11-23",
       "deadline": null,
       "status": "Răspuns parțial primit la 09.12.2026",
-      "responseUrl": null
+      "responseUrl": "/downloads/foi/raspuns-mipe-2026-12-09.pdf"
     },
     {
       "institution": "AMEPIP",
       "sent": "2026-11-21",
-      "registrationNumber": null,
-      "registered": null,
+      "registrationNumber": "152P/23.11.2026",
+      "registered": "2026-11-23",
       "deadline": null,
-      "status": "Trimisă",
-      "responseUrl": null
+      "status": "07.12.2026: menține trimiterea către SGG",
+      "responseUrl": "/downloads/foi/raspuns-amepip-2026-12-07.pdf"
     }
   ],
   "updates": [
@@ -34,8 +34,24 @@
       "text": "Am trimis cererile de informații către SGG, MIPE și AMEPIP."
     },
     {
+      "date": "2026-12-03",
+      "text": "MIPE anunță redirecționarea cererii către SGG."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "AMEPIP menține poziția din 19 noiembrie și indică SGG."
+    },
+    {
       "date": "2026-12-09",
       "text": "MIPE identifică nota-sinteză și șapte acte trimise Comisiei. Copiile nu au fost comunicate de MIPE, iar lista de verificare menționată lipsește din PDF-ul primit."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Primim prin redirecționare adresele SGG din 11 și 15 decembrie: documentele suplimentare nu sunt comunicate, iar poziția este menținută."
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Registrul și analiza au fost actualizate; publicăm copiile răspunsurilor și precizăm documentele încă lipsă."
     }
   ]
 }
