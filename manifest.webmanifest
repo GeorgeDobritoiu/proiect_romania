@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Proiect România",
+  "short_name": "Proiect RO",
+  "description": "Propuneri concrete, ghiduri și documente publice pentru România.",
+  "lang": "ro",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf9f5",
+  "theme_color": "#faf9f5",
+  "categories": ["education", "government", "news"],
+  "icons": [
+    { "src": "/assets/img/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Toate proiectele", "url": "/proiecte", "icons": [{ "src": "/assets/img/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Registrul solicitărilor", "url": "/audit/cereri-544", "icons": [{ "src": "/assets/img/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Propune un proiect", "url": "/propune-un-proiect", "icons": [{ "src": "/assets/img/app/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

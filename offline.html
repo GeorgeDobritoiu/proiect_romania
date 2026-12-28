@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#faf9f5"><title>Fără conexiune | Proiect România</title>
+<style>body{margin:0;background:#faf9f5;color:#172c38;font:17px/1.6 Arial,Helvetica,sans-serif}main{max-width:560px;margin:0 auto;padding:56px 24px}img{border-radius:18px;border:1px solid #d9dedc}h1{font-size:32px;line-height:1.15;margin:24px 0 10px}h2{font-size:18px;margin:34px 0 4px}p{color:#52616a;margin:0 0 20px}button{font:inherit;font-weight:700;min-height:48px;padding:10px 22px;border:0;border-radius:3px;background:#172c38;color:#fff}ul{list-style:none;margin:0;padding:0}li{border-bottom:1px solid #d9dedc}li a{display:block;padding:13px 0;color:#174e68}</style></head>
+<body><main><img src="/assets/img/app/icon-192.png" width="84" height="84" alt=""><h1>Nu ai conexiune la internet.</h1><p>Pagina aceasta nu a fost salvată pe telefon. <span lang="en">You are offline and this page was not saved.</span></p><button type="button" id="retry">Încearcă din nou</button>
+<section id="saved" hidden><h2>Pagini pe care le poți citi acum</h2><ul></ul></section></main>
+<script>
+document.getElementById('retry').addEventListener('click',()=>location.reload());
+(async()=>{if(!('caches'in window))return;const list=document.querySelector('#saved ul');
+for(const name of await caches.keys()){if(!name.startsWith('pr-pages-'))continue;const cache=await caches.open(name);
+for(const request of (await cache.keys()).reverse()){const doc=new DOMParser().parseFromString(await (await cache.match(request)).text(),'text/html');
+const a=document.createElement('a');a.href=new URL(request.url).pathname;a.textContent=(doc.title||a.pathname).replace(/\s*\|\s*Proiect România$/,'');const li=document.createElement('li');li.append(a);list.append(li)}}
+document.getElementById('saved').hidden=!list.children.length})();
+</script></body></html>

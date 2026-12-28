@@ -68,3 +68,10 @@ support links. Its data is in `data/proiecte-de-sustinut.json`; rebuild with
 `python tools/site/support.py`. The navigation generator calls it last to preserve
 the grouped funding menu. No money is collected here. The future crowdfunding
 scope and implementation decisions are in `docs/crowdfunding-plan.md`.
+
+### Installable app (PWA)
+
+`manifest.webmanifest`, `sw.js`, `offline.html`, `assets/pwa.js`, `assets/pwa.css`, icons in `assets/img/app/`.
+Run `python tools/site/pwa.py` last, after any other page generator: it re-adds the app tags, the homepage
+install box and the privacy sentence, and can be run repeatedly. Pages are network-first; PDFs and `/api/` are
+never stored. When `offline.html` or the core icon changes, raise `VERSION` in `sw.js`.

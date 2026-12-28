@@ -1,0 +1,9 @@
+.app-install{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:34px;margin-bottom:34px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.app-install[hidden]{display:none}
+.app-install img{width:64px;height:64px;border-radius:14px;border:1px solid var(--line)}
+.app-install div{flex:1 1 220px;min-width:0}
+.app-install h2{font-size:22px;line-height:1.25;margin:0 0 4px}
+.app-install p{margin:0;font-size:16px;color:var(--muted)}
+.app-install button{font:inherit;font-weight:700;font-size:15px;min-height:48px;padding:10px 20px;border:0;border-radius:3px;background:var(--ink);color:#fff;cursor:pointer}
+.app-install button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.app-install [data-steps]{flex:1 1 100%;color:var(--ink)}
