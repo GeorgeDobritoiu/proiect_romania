@@ -7,7 +7,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[2]
 SKIP = {"offline.html", "frf2030.html", "google576eaa0361bee0b8.html"}
-HEAD = ('<!--pwa--><link href="/manifest.webmanifest" rel="manifest"/>'
+HEAD = ('<!--pwa--><link crossorigin="use-credentials" href="/manifest.webmanifest" rel="manifest"/>'
         '<meta content="#faf9f5" name="theme-color"/>'
         '<link href="/assets/img/app/apple-touch-icon.png" rel="apple-touch-icon"/>'
         '<meta content="Proiect RO" name="apple-mobile-web-app-title"/>'
