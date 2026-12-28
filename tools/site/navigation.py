@@ -104,7 +104,7 @@ for p in P.rglob('*.html'):
  for brand in s.select('.site-brand'):
   brand.clear();brand['aria-label']='Proiect România — '+('Home' if en else 'Acasă')
   brand.append(BeautifulSoup('<img class="brand-map" src="/assets/img/proiect-romania-logo-tricolor.png" width="78" height="52" alt=""/><span class="brand-wordmark"><small>PROIECT</small><strong>ROMÂNIA<span class="brand-dot">.</span></strong></span>','html.parser'))
- for css in ['/assets/directory.css','/assets/homepage.css?v=20261010-tricolor','/assets/editorial-visuals.css?v=20261011']:
+ for css in ['/assets/directory.css','/assets/homepage.css?v=20261228-limbi','/assets/editorial-visuals.css?v=20261011']:
   if not s.select_one(f'link[href="{css}"]'):s.head.append(s.new_tag('link',rel='stylesheet',href=css))
  for js in s.select('script[src]'):
   if js['src'].startswith('/assets/site.js'):js['src']='/assets/site.js?rev=home-20261010'

@@ -29,3 +29,8 @@
 .home-feature-photo.ioanid-photo{min-width:0;min-height:0;aspect-ratio:16/9;align-self:start;width:100%}
 .ioanid-photo>a{position:absolute;inset:0;display:block}
 .ioanid-photo>a>img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* Languages sit beside the menu button; the open menu takes the full row below. */
+.site-header .languages{align-items:center}
+@media(max-width:1000px){.site-header .languages{order:1;margin-left:auto}.site-header .menu-toggle{order:2;margin-left:0}.site-header .site-nav{order:3}}
+@media(max-width:480px){.site-header{gap:8px}.site-header .site-brand .brand-map{width:min(171px,42vw);height:auto;aspect-ratio:171/94}.site-header .languages a{min-width:34px;font-size:13px}.site-header .languages a[aria-current]{text-underline-offset:4px}}
