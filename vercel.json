@@ -316,6 +316,11 @@
       "source": "/proiecte/olimpici-matematica-1959-1989.html",
       "destination": "/proiecte/olimpici-matematica-1959-1989",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/olimpici-matematica-1990-2026.html",
+      "destination": "/proiecte/olimpici-matematica-1990-2026",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -609,6 +614,10 @@
     {
       "source": "/proiecte/olimpici-matematica-1959-1989",
       "destination": "/proiecte/olimpici-matematica-1959-1989.html"
+    },
+    {
+      "source": "/proiecte/olimpici-matematica-1990-2026",
+      "destination": "/proiecte/olimpici-matematica-1990-2026.html"
     }
   ]
 }
