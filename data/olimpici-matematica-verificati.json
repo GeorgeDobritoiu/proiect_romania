@@ -1,0 +1,256 @@
+{
+  "titlu": "Registrul public al traseelor olimpicilor români la matematică",
+  "versiune": "0.1",
+  "data": "2026-12-29",
+  "articol": "https://proiectromania.ro/proiecte/olimpici-matematica-1959-1989",
+  "metodologie": "Primele opt cazuri publicate în articol; nu este un eșantion reprezentativ, nici o listă exhaustivă. Țările indică activitate profesională documentată, nu domiciliu sau cetățenie. Rezultatele fără punctaj confirmat rămân null. Nu permite estimarea ratei de emigrare. Corecții: https://proiectromania.ro/contact.",
+  "profiluri": [
+    {
+      "id": "PR-IMO-001",
+      "nume": "Viorel Barbu",
+      "rezultate": [
+        {
+          "an": 1959,
+          "nume_imo": "Viorel Barbu",
+          "pozitie": "17",
+          "premiu": "Mențiune",
+          "puncte": 28,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Matematică, analiză și ecuații diferențiale",
+      "tari_activitate_documentata": "România",
+      "parcurs_documentat": "Universitatea Alexandru Ioan Cuza din Iași; Academia Română (biografie publicată în 2018).",
+      "surse_biografice": [
+        "https://www.scoala9.ro/amintiri-de-la-prima-olimpiada-de-matematica-din-istorie/62",
+        "https://www.math.uaic.ro/~barbu/"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-002",
+      "nume": "Bogdan-Călin Enescu",
+      "rezultate": [
+        {
+          "an": 1977,
+          "nume_imo": "Calin-Bogdan Enescu",
+          "pozitie": "61",
+          "premiu": "Bronz",
+          "puncte": 20,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1978,
+          "nume_imo": "Bogdan Enescu",
+          "pozitie": "4",
+          "premiu": "Aur",
+          "puncte": 36,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1979,
+          "nume_imo": null,
+          "pozitie": null,
+          "premiu": "Bronz",
+          "puncte": null,
+          "sursa": "https://primariabuzau.ro/turism/personalitati-buzoiene/"
+        }
+      ],
+      "domeniu": "Educație și mentorat olimpic",
+      "tari_activitate_documentata": "România",
+      "parcurs_documentat": "Profesor la Colegiul Național Bogdan Petriceicu Hasdeu din Buzău; a pregătit loturile olimpice.",
+      "surse_biografice": [
+        "https://primariabuzau.ro/turism/personalitati-buzoiene/",
+        "https://www.edupedu.ro/bogdan-enescu-primul-profesor-olimpic-international-la-matematica-cu-elevi-medaliati-la-olimpiada-internationala-de-matematica-o-societate-bazata-pe-pile-nu-functioneaza-in-momente-de-criza-la-cla/"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-003",
+      "nume": "Ion Moraru",
+      "rezultate": [
+        {
+          "an": 1981,
+          "nume_imo": null,
+          "pozitie": null,
+          "premiu": "Bronz",
+          "puncte": null,
+          "sursa": "https://www.imo-official.org/participant_r.aspx?id=16698"
+        }
+      ],
+      "domeniu": "Medicină, biologie celulară și modelare computațională",
+      "tari_activitate_documentata": "SUA",
+      "parcurs_documentat": "UConn Health; dezvoltarea Virtual Cell, documentată în 2010.",
+      "surse_biografice": [
+        "https://today.uconn.edu/2010/10/how-ion-moraru-delivered-the-virtual-cell-to-the-world/",
+        "https://www.imo-official.org/participant_r.aspx?id=16698"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-004",
+      "nume": "Daniel Tătaru",
+      "rezultate": [
+        {
+          "an": 1984,
+          "nume_imo": "Daniel Tătaru",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1985,
+          "nume_imo": "Daniel Tătaru",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Matematică, analiză",
+      "tari_activitate_documentata": "SUA",
+      "parcurs_documentat": "University of California, Berkeley; premiul Bôcher (2001); membru de onoare al Academiei Române (2014).",
+      "surse_biografice": [
+        "https://math.berkeley.edu/~tataru/bio.html"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-005",
+      "nume": "Louis Funar",
+      "rezultate": [
+        {
+          "an": 1983,
+          "nume_imo": "Louis Funar",
+          "pozitie": "78",
+          "premiu": "Bronz",
+          "puncte": 17,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1984,
+          "nume_imo": "Louis Funar",
+          "pozitie": "12",
+          "premiu": "Aur",
+          "puncte": 40,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1985,
+          "nume_imo": "Louis Funar",
+          "pozitie": "19",
+          "premiu": "Argint",
+          "puncte": 31,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Matematică, cercetare",
+      "tari_activitate_documentata": "Franța",
+      "parcurs_documentat": "CNRS, Institut Fourier, Grenoble; director începând din 2021 conform profilului.",
+      "surse_biografice": [
+        "https://www-fourier.univ-grenoble-alpes.fr/~funar/",
+        "https://www.bibliotecadeva.ro/periodice/flacara/1984/08/flacara_1984_08_32.pdf#page=10"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-006",
+      "nume": "Andrei Moroianu",
+      "rezultate": [
+        {
+          "an": 1987,
+          "nume_imo": "Andrei Moroianu",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1988,
+          "nume_imo": "Andrei Moroianu",
+          "pozitie": "31",
+          "premiu": "Argint",
+          "puncte": 29,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1989,
+          "nume_imo": "Andrei Moroianu",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Geometrie diferențială",
+      "tari_activitate_documentata": "Franța",
+      "parcurs_documentat": "CNRS, laboratorul de matematică din Orsay; director de cercetare din 2012 conform CV.",
+      "surse_biografice": [
+        "https://moroianu.perso.math.cnrs.fr/cv/cv.html",
+        "https://ad-astra.ro/whos-who/?userid=263"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-007",
+      "nume": "Florin Belgun",
+      "rezultate": [
+        {
+          "an": 1988,
+          "nume_imo": "Florin Belgun",
+          "pozitie": "38",
+          "premiu": "Argint",
+          "puncte": 28,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1989,
+          "nume_imo": "Florin Belgun",
+          "pozitie": "48",
+          "premiu": "Argint",
+          "puncte": 33,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Matematică",
+      "tari_activitate_documentata": "România; Franța; Germania",
+      "parcurs_documentat": "Studiu și activitate în Franța și Germania, revenire profesională la IMAR în 2014 potrivit interviului din 2023.",
+      "surse_biografice": [
+        "https://www.imar.ro/ro/research-staff/florin-belgun",
+        "https://www.libertatea.ro/stiri/lui-nicusor-i-se-furasera-toate-hainele-mai-avea-doar-slipul-de-pe-el-povestile-si-destinele-din-spatele-fotografiei-de-acum-35-de-ani-cu-olimpicii-la-matematica-publicata-de-prim-4602567"
+      ],
+      "data_verificarii": "2026-12-29"
+    },
+    {
+      "id": "PR-IMO-008",
+      "nume": "Nicușor Dan",
+      "rezultate": [
+        {
+          "an": 1987,
+          "nume_imo": "Nicuşor Dan",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        },
+        {
+          "an": 1988,
+          "nume_imo": "Nicuşor Dan",
+          "pozitie": "1",
+          "premiu": "Aur",
+          "puncte": 42,
+          "sursa": "https://www.imo-official.org/results/individual/country/ROU/"
+        }
+      ],
+      "domeniu": "Matematică, cercetare și viață publică",
+      "tari_activitate_documentata": "Franța; România",
+      "parcurs_documentat": "Doctorat în Franța în 1998; cercetător IMAR 1998–2016; ales președinte în 2025.",
+      "surse_biografice": [
+        "https://www.imo-official.org/participant_r.aspx?id=1571",
+        "https://agerpres.ro/documentare/2025/05/26/nicusor-dan-depune-juramantul-de-presedinte-in-plenul-comun-al-parlamentului-fisa-biografica--1452984"
+      ],
+      "data_verificarii": "2026-12-29"
+    }
+  ]
+}
