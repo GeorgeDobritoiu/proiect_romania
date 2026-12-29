@@ -311,6 +311,11 @@
       "source": "/proiecte/ziromania.html",
       "destination": "/proiecte/ziromania",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/olimpici-matematica-1959-1989.html",
+      "destination": "/proiecte/olimpici-matematica-1959-1989",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -600,6 +605,10 @@
     {
       "source": "/proiecte/ziromania",
       "destination": "/proiecte/ziromania.html"
+    },
+    {
+      "source": "/proiecte/olimpici-matematica-1959-1989",
+      "destination": "/proiecte/olimpici-matematica-1959-1989.html"
     }
   ]
 }
