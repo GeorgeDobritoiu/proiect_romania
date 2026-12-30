@@ -321,6 +321,11 @@
       "source": "/proiecte/olimpici-matematica-1990-2026.html",
       "destination": "/proiecte/olimpici-matematica-1990-2026",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/scoala-romaneasca-pisa-2006-2025.html",
+      "destination": "/proiecte/scoala-romaneasca-pisa-2006-2025",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -618,6 +623,10 @@
     {
       "source": "/proiecte/olimpici-matematica-1990-2026",
       "destination": "/proiecte/olimpici-matematica-1990-2026.html"
+    },
+    {
+      "source": "/proiecte/scoala-romaneasca-pisa-2006-2025",
+      "destination": "/proiecte/scoala-romaneasca-pisa-2006-2025.html"
     }
   ]
 }
