@@ -336,6 +336,11 @@
       "source": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma.html",
       "destination": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma",
       "permanent": true
+    },
+    {
+      "source": "/dosar/scoala-romaneasca.html",
+      "destination": "/dosar/scoala-romaneasca",
+      "permanent": true
     }
   ],
   "headers": [
@@ -645,6 +650,10 @@
     {
       "source": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma",
       "destination": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma.html"
+    },
+    {
+      "source": "/dosar/scoala-romaneasca",
+      "destination": "/dosar/scoala-romaneasca.html"
     }
   ]
 }
