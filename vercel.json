@@ -326,6 +326,16 @@
       "source": "/proiecte/scoala-romaneasca-pisa-2006-2025.html",
       "destination": "/proiecte/scoala-romaneasca-pisa-2006-2025",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/profesorul-si-scoala-romaneasca-1969-2026.html",
+      "destination": "/proiecte/profesorul-si-scoala-romaneasca-1969-2026",
+      "permanent": true
+    },
+    {
+      "source": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma.html",
+      "destination": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma",
+      "permanent": true
     }
   ],
   "headers": [
@@ -627,6 +637,14 @@
     {
       "source": "/proiecte/scoala-romaneasca-pisa-2006-2025",
       "destination": "/proiecte/scoala-romaneasca-pisa-2006-2025.html"
+    },
+    {
+      "source": "/proiecte/profesorul-si-scoala-romaneasca-1969-2026",
+      "destination": "/proiecte/profesorul-si-scoala-romaneasca-1969-2026.html"
+    },
+    {
+      "source": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma",
+      "destination": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma.html"
     }
   ]
 }
