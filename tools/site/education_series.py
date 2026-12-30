@@ -82,3 +82,9 @@ if __name__=='__main__':
     hub=ROOT/'dosar/scoala-romaneasca.html';hub.parent.mkdir(parents=True,exist_ok=True)
     hub.write_text(render_hub(source))
     homepage.write_text(update_home(source))
+    # Regenerate English overview and restore matching language links.
+    from editorial_refresh import translate_pages, update_home_and_directory, navigation
+    translate_pages()
+    update_home_and_directory()
+    navigation()
+

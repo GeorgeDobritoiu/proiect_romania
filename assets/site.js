@@ -11,15 +11,16 @@ document.documentElement.classList.add('js');
 const toggle=document.querySelector('.menu-toggle'), menu=document.querySelector('.site-nav');
 toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));menu.classList.toggle('is-open',open)});
 
-const projectMenu=document.querySelector('.nav-projects');
-document.addEventListener('click',event=>{if(projectMenu?.open&&!projectMenu.contains(event.target))projectMenu.open=false});
-document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;if(projectMenu?.open){projectMenu.open=false;projectMenu.querySelector('summary').focus()}else if(toggle?.getAttribute('aria-expanded')==='true'){toggle.setAttribute('aria-expanded','false');menu.classList.remove('is-open');toggle.focus()}});
-menu?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{if(projectMenu)projectMenu.open=false;if(toggle){toggle.setAttribute('aria-expanded','false');menu.classList.remove('is-open')}}));
+const navGroups=Array.from(menu?.querySelectorAll('details.nav-projects')||[]);
+navGroups.forEach(group=>group.addEventListener('toggle',()=>{if(group.open)navGroups.forEach(other=>{if(other!==group)other.open=false})}));
+document.addEventListener('click',event=>navGroups.forEach(group=>{if(group.open&&!group.contains(event.target))group.open=false}));
+document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=navGroups.find(group=>group.open);if(open){open.open=false;open.querySelector('summary')?.focus()}else if(toggle?.getAttribute('aria-expanded')==='true'){toggle.setAttribute('aria-expanded','false');menu?.classList.remove('is-open');toggle.focus()}});
+menu?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navGroups.forEach(group=>group.open=false);if(toggle){toggle.setAttribute('aria-expanded','false');menu.classList.remove('is-open')}}));
 
 function addPageSharing() {
   const canonical = document.querySelector('link[rel="canonical"]');
   const url = new URL(canonical?.href || location.href);
-  const isArticle = /^\/(?:proiecte|initiative-cetatenesti|en\/projects|audit|dosar|oportunitati-de-finantare)\/[^/]+\/?$/.test(url.pathname);
+  const isArticle = /^\/(?:proiecte|initiative-cetatenesti|en\/projects|en\/research|audit|dosar|oportunitati-de-finantare)\/[^/]+\/?$/.test(url.pathname);
   const heading = document.querySelector('main h1') || document.querySelector('h1');
   if (!isArticle || !heading) return;
 
@@ -80,3 +81,4 @@ function addPageSharing() {
 }
 
 addPageSharing();
+

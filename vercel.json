@@ -341,6 +341,21 @@
       "source": "/dosar/scoala-romaneasca.html",
       "destination": "/dosar/scoala-romaneasca",
       "permanent": true
+    },
+    {
+      "source": "/en/research/romanian-education.html",
+      "destination": "/en/research/romanian-education",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/projects/ioanid-community-garden.html",
+      "destination": "/en/projects/ioanid-community-garden",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/projects/facem-loc.html",
+      "destination": "/en/projects/facem-loc",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -654,6 +669,18 @@
     {
       "source": "/dosar/scoala-romaneasca",
       "destination": "/dosar/scoala-romaneasca.html"
+    },
+    {
+      "source": "/en/research/romanian-education",
+      "destination": "/en/research/romanian-education.html"
+    },
+    {
+      "source": "/en/projects/ioanid-community-garden",
+      "destination": "/en/projects/ioanid-community-garden.html"
+    },
+    {
+      "source": "/en/projects/facem-loc",
+      "destination": "/en/projects/facem-loc.html"
     }
   ]
 }
