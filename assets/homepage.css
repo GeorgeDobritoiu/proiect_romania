@@ -91,19 +91,30 @@
 /* Metric cover is one link, but typography inside remains an editorial graphic. */
 .olympiad-series-cover.pisa-card-cover,.olympiad-series-cover.pisa-card-cover:hover{text-decoration:none}
 
-/* The education dossier has a compact, indexable home entry and a full collection page. */
+/* Education dossier: editorial feature, clear contrast and a clickable photograph. */
 .education-dossier-teaser{margin:34px auto 40px;scroll-margin-top:16px}
-.education-dossier-panel{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;background:#f3efe4;border:1px solid var(--line);border-top:4px solid #174e68;border-radius:9px;padding:clamp(22px,4vw,40px)}
-.education-dossier-intro h2{font-size:clamp(1.85rem,3.4vw,2.8rem);line-height:1.12;letter-spacing:-.035em;margin:9px 0 12px;max-width:none}
-.education-dossier-intro h2 a{text-decoration:none}.education-dossier-intro h2 a:hover{text-decoration:underline}
-.education-dossier-intro>p:not(.eyebrow){font-size:1.04rem;line-height:1.6;max-width:61ch;color:var(--muted);margin:0 0 20px}
-.education-dossier-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
-.education-dossier-recent{border-left:1px solid #d6d4cb;padding-left:clamp(20px,3vw,35px);min-width:0}
-.education-dossier-recent h3{font-size:.86rem;color:var(--muted);margin:0 0 10px}
-.education-dossier-recent ul{list-style:none;margin:0;padding:0}
-.education-dossier-recent li+li{border-top:1px solid #d6d4cb}
-.education-dossier-recent a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;color:var(--ink);font-size:1.05rem;font-weight:650;text-decoration:none}
-.education-dossier-recent a:hover{text-decoration:underline}
+.education-dossier-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.98fr);align-items:stretch;background:#142c3a;color:#fff;border:1px solid #142c3a;border-radius:10px;overflow:hidden;box-shadow:0 8px 24px #132b391c;transition:box-shadow .2s ease}
+.education-dossier-panel:hover{box-shadow:0 12px 30px #132b3936}
+.education-dossier-intro{padding:clamp(25px,4vw,52px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0}
+.education-dossier-intro .eyebrow{font-size:.78rem;line-height:1.35;font-weight:750;letter-spacing:.12em;color:#f1c66a;margin:0 0 16px}
+.education-dossier-intro h2{font-size:clamp(2.5rem,4.85vw,4.1rem);line-height:.99;letter-spacing:-.045em;margin:0 0 19px;max-width:none;color:#fff}
+.education-dossier-intro h2 a{color:inherit;text-decoration:none}.education-dossier-intro h2 a:hover{color:#f9d383}
+.education-dossier-intro>p:not(.eyebrow){font-size:clamp(1rem,1.5vw,1.14rem);line-height:1.55;max-width:50ch;color:#e2e9ed;margin:0 0 24px}
+.education-dossier-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 20px}
+.education-dossier-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;background:#f0c66b;color:#152c39!important;border:1px solid #f0c66b;border-radius:4px;padding:14px 19px;font-size:1rem;line-height:1.35;font-weight:750;text-decoration:none!important;min-height:50px;transition:background .16s ease,transform .16s ease}
+.education-dossier-cta:hover{background:#ffe19a;transform:translateY(-2px)}
+.education-dossier-cta span{font-size:1.4rem;line-height:1}
+.education-dossier-share{font-size:.88rem;line-height:1.3;color:#e1e8ed!important;text-underline-offset:4px;text-decoration:underline;font-weight:600}
+.education-dossier-share:hover{color:#f9d383!important}
+.education-dossier-panel a:focus-visible{outline:3px solid #ffda83;outline-offset:4px}
+.education-dossier-photo{display:block;position:relative;min-height:350px;overflow:hidden;background:#625648}
+.education-dossier-photo picture,.education-dossier-photo img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.education-dossier-photo img{object-fit:cover;object-position:65% 55%;transition:transform .35s ease}
+.education-dossier-photo:hover img{transform:scale(1.035)}
+.education-dossier-photo:focus-visible{outline-offset:-5px!important}
+.education-dossier-photo-credit{position:absolute;bottom:12px;right:12px;background:#102734d9;color:#fff;font-size:.71rem;line-height:1.3;padding:5px 8px;border-radius:3px}
+@media(prefers-reduced-motion:reduce){.education-dossier-panel,.education-dossier-cta,.education-dossier-photo img{transition:none}.education-dossier-cta:hover,.education-dossier-photo:hover img{transform:none}}
+@media(max-width:760px){.education-dossier-teaser{margin:24px auto 30px}.education-dossier-panel{grid-template-columns:1fr}.education-dossier-photo{order:-1;aspect-ratio:16/9;min-height:0}.education-dossier-photo img{object-position:65% 55%}.education-dossier-intro{padding:26px 24px 28px}.education-dossier-intro .eyebrow{margin-bottom:12px}.education-dossier-intro h2{font-size:clamp(2.5rem,9vw,3.5rem);margin-bottom:16px}.education-dossier-intro>p:not(.eyebrow){margin-bottom:22px}.education-dossier-actions{width:100%;gap:14px}.education-dossier-cta{width:100%}}
 .education-hub-intro{padding-top:clamp(24px,5vw,54px);padding-bottom:22px}
 .education-hub-back{display:inline-block;margin:0 0 22px;color:var(--blue)}
 .education-hub-intro h1{font-size:clamp(2.3rem,5.8vw,4.15rem);line-height:1.08;letter-spacing:-.045em;margin:12px 0 18px;max-width:22ch;overflow-wrap:anywhere}
@@ -115,4 +126,4 @@
 .education-hub-section-heading{display:flex;gap:12px;align-items:baseline;justify-content:space-between;border-top:1px solid var(--line);padding-top:23px;margin-bottom:18px}
 .education-hub-section-heading h2{margin:0}
 .education-hub-section-heading p{color:var(--muted);font-size:.9rem;margin:0}
-@media(max-width:760px){.education-dossier-teaser{margin:24px auto 30px}.education-dossier-panel{grid-template-columns:1fr;gap:20px}.education-dossier-recent{border-left:0;border-top:1px solid #d6d4cb;padding:18px 0 0}.education-hub-section-heading{display:block}.education-hub-section-heading p{margin-top:6px}.education-hub-share{align-items:flex-start}}
+@media(max-width:760px){.education-hub-section-heading{display:block}.education-hub-section-heading p{margin-top:6px}.education-hub-share{align-items:flex-start}}

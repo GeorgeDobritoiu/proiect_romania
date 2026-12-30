@@ -29,12 +29,14 @@ def card(i):
 
 def home_section():
     articles=items()
-    recent=''.join(f'<li><a href="{escape(a["path"],quote=True)}">{escape(a["title"])} <span aria-hidden="true">→</span></a></li>' for a in articles[-2:])
     return f'''<section class="wrap education-dossier-teaser" aria-labelledby="olympiad-series-title">
 <div class="education-dossier-panel">
-<div class="education-dossier-intro"><p class="eyebrow">DOSAR TEMATIC · EDUCAȚIE</p><h2 id="olympiad-series-title"><a href="{PATH}">Școala românească</a></h2>
-<p>{DESCRIPTION}</p><div class="education-dossier-actions"><a class="btn" href="{PATH}">Deschide dosarul · {len(articles)} articole <span aria-hidden="true">→</span></a><a class="home-text-link" href="{FB}" target="_blank" rel="noopener noreferrer">Distribuie pe Facebook</a></div></div>
-<div class="education-dossier-recent"><h3>Articole recente</h3><ul>{recent}</ul></div>
+<div class="education-dossier-intro"><p class="eyebrow">DOSAR TEMATIC · {len(articles)} ARTICOLE</p>
+<h2 id="olympiad-series-title"><a href="{PATH}">Școala<br/> românească</a></h2>
+<p>De la medaliile olimpicilor la rezultatele PISA. Ce ne spune școala românească despre viitorul României?</p>
+<div class="education-dossier-actions"><a class="education-dossier-cta" href="{PATH}">Citește dosarul complet <span aria-hidden="true">→</span></a>
+<a class="education-dossier-share" href="{FB}" target="_blank" rel="noopener noreferrer">Distribuie pe Facebook</a></div></div>
+<a class="education-dossier-photo" href="{PATH}" aria-label="Citește dosarul Școala românească"><picture><source media="(max-width: 760px)" srcset="/assets/img/dosar-scoala-clasa-mobil.webp"/><img src="/assets/img/dosar-scoala-clasa.webp" alt="Imagine ilustrativă generată cu AI: o sală de clasă, bănci, cărți și un caiet de matematică." width="1200" height="800" loading="lazy" decoding="async"/></picture><span class="education-dossier-photo-credit">Imagine ilustrativă · AI</span></a>
 </div></section>'''
 
 def hub_main():
