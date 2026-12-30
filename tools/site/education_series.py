@@ -11,7 +11,7 @@ DOMAIN='https://proiectromania.ro'
 PATH='/dosar/scoala-romaneasca'
 URL=DOMAIN+PATH
 TITLE='Dosarul Școala românească'
-DESCRIPTION='Olimpiade internaționale, PISA, cariera profesorilor și reforma educației: analize, date și propuneri pentru viitorul școlii românești.'
+DESCRIPTION='Olimpiade internaționale, PISA, profesori, reforma educației și universități: analize, date și propuneri pentru viitorul educației românești.'
 IMAGE=DOMAIN+'/assets/img/dosar-scoala-romaneasca.png'
 FB='https://www.facebook.com/sharer/sharer.php?u='+quote(URL,safe='')
 DATA=ROOT/'data/educatie.json'
@@ -33,7 +33,7 @@ def home_section():
 <div class="education-dossier-panel">
 <div class="education-dossier-intro"><p class="eyebrow">DOSAR TEMATIC · {len(articles)} ARTICOLE</p>
 <h2 id="olympiad-series-title"><a href="{PATH}">Școala<br/> românească</a></h2>
-<p>De la medaliile olimpicilor la rezultatele PISA. Ce ne spune școala românească despre viitorul României?</p>
+<p>De la medaliile olimpicilor și rezultatele PISA la universități și cariere. Ce ne spune educația despre viitorul României?</p>
 <div class="education-dossier-actions"><a class="education-dossier-cta" href="{PATH}">Citește dosarul complet <span aria-hidden="true">→</span></a>
 <a class="education-dossier-share" href="{FB}" target="_blank" rel="noopener noreferrer">Distribuie pe Facebook</a></div></div>
 <a class="education-dossier-photo" href="{PATH}" aria-label="Citește dosarul Școala românească"><picture><source media="(max-width: 760px)" srcset="/assets/img/dosar-scoala-clasa-mobil.webp"/><img src="/assets/img/dosar-scoala-clasa.webp" alt="Imagine ilustrativă generată cu AI: o sală de clasă, bănci, cărți și un caiet de matematică." width="1200" height="800" loading="lazy" decoding="async"/></picture><span class="education-dossier-photo-credit">Imagine ilustrativă · AI</span></a>
@@ -44,7 +44,7 @@ def hub_main():
     return f'''<main id="main"><section class="wrap education-hub-intro">
 <a class="education-hub-back" href="/">← Acasă</a><p class="eyebrow">DOSAR TEMATIC · EDUCAȚIE</p>
 <h1>{TITLE}</h1><p class="lead">{DESCRIPTION}</p>
-<p class="education-hub-context">De la performanța olimpicilor înainte și după 1989 la educația de bază, rolul profesorului și noile paradigme de învățare. Dosarul va fi completat pe măsură ce publicăm noi analize, inclusiv despre universități.</p>
+<p class="education-hub-context">De la performanța olimpicilor înainte și după 1989 la educația de bază, rolul profesorului, noile paradigme de învățare și evoluția universităților. Dosarul va fi completat pe măsură ce publicăm noi analize.</p>
 <div class="education-hub-share"><a class="btn" href="{FB}" target="_blank" rel="noopener noreferrer">Distribuie dosarul pe Facebook</a><p>{len(articles)} articole publicate · se actualizează</p></div>
 </section><section class="wrap olympiad-series education-hub-series" aria-labelledby="education-articles"><div class="education-hub-section-heading"><h2 id="education-articles">Articolele dosarului</h2><p>În ordinea publicării</p></div><div class="olympiad-series-grid">{''.join(card(a) for a in articles)}</div></section></main>'''
 

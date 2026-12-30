@@ -103,16 +103,17 @@ def translate_pages():
         ('Part II · 1990–2026','Who carried mathematical excellence forward?','Across 37 editions Romania recorded 215 medals. Eleven career profiles help explore what changed after the Revolution and the contributions of teachers, schools and families.'),
         ('Part III · 2006–2025','Elite achievement and foundational skills','A review of pre-university schooling, PISA and TIMSS, including what these assessments measure, educational inequalities, and the distinction between competition success and outcomes for the wider school population.'),
         ('Part IV · 1969–2026','Teachers and the Romanian school system','A look at teacher status, entry and permanent-post examinations, staffing disparities between rural and urban communities, and professional development, including digital teaching.'),
-        ('Part V · 2027–2030','Romanian education in 2030','A proposed reform programme: regional mentoring, diaspora expertise, responsible AI use and curriculum renewal. The first-stage cost of €202,000 for ten schools is a modelled estimate, not an approved allocation.')
+        ('Part V · 2027–2030','Romanian education in 2030','A proposed reform programme: regional mentoring, diaspora expertise, responsible AI use and curriculum renewal. The first-stage cost of €202,000 for ten schools is a modelled estimate, not an approved allocation.'),
+        ('Part VI · 1990–2026','Romania’s universities, 1990–2026','Higher education after 1989: the expansion of public and private universities, accreditation, the baccalaureate, state funding and tuition fees, graduate employment and international rankings. The study distinguishes historical evidence from recent surveys and outlines follow-up research in 2027.')
     ]
     cards=''
     for j,i in enumerate(entries):
         part,title,summary=details[j] if j<len(details) else ('New study · Romanian',i['title'],'The complete article is available in Romanian; an English summary has not yet been published.')
         cards+=f'<article class="directory-card"><p class="directory-category">{escape(part)}</p><h2><a href="{i["path"]}" >{escape(title)}</a></h2><p class="directory-description">{escape(summary)}</p><a class="home-text-link" href="{i["path"]}">Read full article (Romanian) →</a></article>'
     title='Romanian education: the research dossier'
-    desc='Research on mathematics Olympiads, foundational learning, teacher careers and the future of Romania’s schools.'
+    desc='Research on mathematics Olympiads, foundational learning, teacher careers, education reform and Romania’s universities.'
     fb='https://www.facebook.com/sharer/sharer.php?u='+quote(DOMAIN+EE,safe='')
-    body=f'<main id="main"><section class="wrap education-hub-intro"><a class="education-hub-back" href="/en">← Home</a><p class="eyebrow">RESEARCH · EDUCATION</p><h1>{title}</h1><p class="lead">{desc}</p><p class="education-hub-context">The summaries below introduce each article in English; the full studies and their sources remain in Romanian. Further university research will be added separately as it is published.</p><div class="education-hub-share"><a class="btn" href="{fb}" target="_blank" rel="noopener noreferrer">Share on Facebook</a><p>{len(entries)} published studies</p></div></section><section class="wrap directory-results"><div class="home-section-heading"><h2>Explore the studies</h2></div><div class="directory-grid">{cards}</div><p><a href="{E}">View the original Romanian dossier →</a></p></section></main>'
+    body=f'<main id="main"><section class="wrap education-hub-intro"><a class="education-hub-back" href="/en">← Home</a><p class="eyebrow">RESEARCH · EDUCATION</p><h1>{title}</h1><p class="lead">{desc}</p><p class="education-hub-context">The summaries below introduce each article in English; the full studies and their sources remain in Romanian. The dossier now includes an analysis of higher education.</p><div class="education-hub-share"><a class="btn" href="{fb}" target="_blank" rel="noopener noreferrer">Share on Facebook</a><p>{len(entries)} published studies</p></div></section><section class="wrap directory-results"><div class="home-section-heading"><h2>Explore the studies</h2></div><div class="directory-grid">{cards}</div><p><a href="{E}">View the original Romanian dossier →</a></p></section></main>'
     write(EE,english_page(E,EE,title,desc,body,DOMAIN+'/assets/img/dosar-scoala-clasa.webp'))
     write(E,pair(read(E),E,EE))
 
@@ -126,7 +127,7 @@ def update_home_and_directory():
     # Mirror the live Romanian homepage, not an obsolete English layout.
     if 'education-dossier-teaser' not in en:
         teaser=re.search(r'<section class="wrap education-dossier-teaser".*?</section>',ro,re.S).group(0)
-        teaser=teaser.replace(E,EE).replace('DOSAR TEMATIC · 5 ARTICOLE','RESEARCH DOSSIER · 5 STUDIES').replace('Școala<br/> românească','Romanian<br/> education').replace('De la medaliile olimpicilor la rezultatele PISA. Ce ne spune școala românească despre viitorul României?','From Olympiad medals to PISA results. What can Romania’s schools tell us about the country’s future?').replace('Citește dosarul complet','Explore the dossier').replace('Distribuie pe Facebook','Share on Facebook').replace('Citește dosarul Școala românească','Explore the Romanian education dossier').replace('Imagine ilustrativă generată cu AI: o sală de clasă, bănci, cărți și un caiet de matematică.','AI-generated illustration of a classroom, desks, books and a mathematics notebook.').replace('Imagine ilustrativă · AI','AI illustration').replace(quote(DOMAIN+E,safe=''),quote(DOMAIN+EE,safe=''))
+        teaser=teaser.replace(E,EE).replace('Școala<br/> românească','Romanian<br/> education').replace('De la medaliile olimpicilor și rezultatele PISA la universități și cariere. Ce ne spune educația despre viitorul României?','From Olympiad medals and PISA results to universities and careers. What can education tell us about Romania’s future?').replace('Citește dosarul complet','Explore the dossier').replace('Distribuie pe Facebook','Share on Facebook').replace('Citește dosarul Școala românească','Explore the Romanian education dossier').replace('Imagine ilustrativă generată cu AI: o sală de clasă, bănci, cărți și un caiet de matematică.','AI-generated illustration of a classroom, desks, books and a mathematics notebook.').replace('Imagine ilustrativă · AI','AI illustration').replace(quote(DOMAIN+E,safe=''),quote(DOMAIN+EE,safe=''))
         teaser=re.sub(r'DOSAR TEMATIC · (\d+) ARTICOLE',r'RESEARCH DOSSIER · \1 STUDIES',teaser)
         if 'Romanian<br/>' not in teaser: teaser=rx(teaser,r'(<h2 id="olympiad-series-title"><a[^>]*>).*?</a></h2>',f'<h2 id="olympiad-series-title"><a href="{EE}">Romanian<br/> education</a></h2>',1)
         reform=f'<section class="wrap" style="padding:28px 0"><a href="{REF}" style="display:block;padding:26px;border-radius:14px;border:1px solid #d6e1ed;background:#f2f6fa;text-decoration:none;color:#173f68"><span style="font-size:.85rem;font-weight:700;letter-spacing:.08em">PUBLIC ADMINISTRATION REFORM</span><h2 style="margin:10px 0">Reforming Romania’s public administration →</h2><p style="margin:0">Regionalisation, public institutions, overlapping responsibilities and official documents. Research collection in Romanian.</p></a></section>'
@@ -142,6 +143,9 @@ def update_home_and_directory():
         en=en.replace('<article class="home-feature">','<div class="home-feature-grid">'+garden+'<article class="home-feature">',1)
         en=en.replace('<div class="directory-grid editorial-project-grid">',zi+facem+'<div class="directory-grid editorial-project-grid">',1)
         en=en.replace('<div class="directory-grid editorial-project-grid">','</div><div class="directory-grid editorial-project-grid">',1)
+    count=len(json.loads((ROOT / 'data/educatie.json').read_text()))
+    en=re.sub(r'RESEARCH DOSSIER · \d+ STUDIES',f'RESEARCH DOSSIER · {count} STUDIES',en)
+    en=en.replace('From Olympiad medals to PISA results. What can Romania’s schools tell us about the country’s future?','From Olympiad medals and PISA results to universities and careers. What can education tell us about Romania’s future?')
     en=en.replace('All 25 projects and initiatives','All 27 projects and initiatives')
     write('/en',en)
     replacements=[('Două piațete testate împreună cu vecinii.','Două piațete propuse pentru testare; finalist, neselectat pentru finanțare în ediția 2026.'),('Vecinii propun o grădină comunitară de 900 m² în București.','Grădină comunitară de 900 m², selectată pentru finanțare la 11 decembrie 2026.')]
@@ -149,7 +153,7 @@ def update_home_and_directory():
         s=read(route)
         for a,b in replacements:s=s.replace(a,b)
         if route=='/proiecte' and 'class="directory-research-link"' not in s:
-            s=s.replace('<div class="directory-grid">',f'<p class="directory-research-link"><a href="{E}">Dosarul Școala românească — toate cele cinci articole →</a></p><div class="directory-grid">',1)
+            s=s.replace('<div class="directory-grid">',f'<p class="directory-research-link"><a href="{E}">Dosarul Școala românească — toate articolele →</a></p><div class="directory-grid">',1)
         write(route,s)
     s=read('/en/projects')
     cards=[
@@ -163,7 +167,7 @@ def update_home_and_directory():
         label=('Environment &amp; community' if cat=='mediu' else 'Democracy')+(' · RO' if roonly else '')
         additions+=f'<article class="directory-card" data-category="{cat}"><div class="directory-mark"><div class="editorial-visual visual-type tone-{cat}"><strong>{escape(title)}</strong></div></div><p class="directory-category">{label}</p><h2><a href="{url}">{escape(title)}</a></h2><p class="directory-description">{escape(desc)}</p><p class="directory-author">{escape(author)}</p></article>'
     s=s.replace('<div class="directory-grid">','<div class="directory-grid">'+additions,1)
-    if 'class="directory-research-link"' not in s:s=s.replace('<div class="directory-grid">',f'<p class="directory-research-link"><a href="{EE}">Romanian education dossier — five studies with English summaries →</a></p><div class="directory-grid">',1)
+    if 'class="directory-research-link"' not in s:s=s.replace('<div class="directory-grid">',f'<p class="directory-research-link"><a href="{EE}">Romanian education dossier — studies with English summaries →</a></p><div class="directory-grid">',1)
     write('/en/projects',s)
 
 def navigation():

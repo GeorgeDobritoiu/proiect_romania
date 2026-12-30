@@ -38,5 +38,13 @@
     "summary": "Centre de mentorat, diaspora, AI și curriculum: un program-pilot cu buget transparent.",
     "link_label": "Citește partea a V-a →",
     "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma\" aria-label=\"Citește partea a V-a: Școala românească în 2030\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">PROPUNERE · FEZABILITATE</span><span class=\"pisa-metric-value\">€202.000</span><span class=\"pisa-metric-description\">estimare pentru prima etapă, în 10 școli</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>100</strong> profesori</span><span><strong>8</strong> mentori locali</span></div><span class=\"pisa-metric-source\">Simulare Proiect România, nu finanțare aprobată</span></div></a>"
+  },
+  {
+    "path": "/proiecte/universitatile-romaniei-1990-2026",
+    "part": "Partea a VI-a · 1990–2026",
+    "title": "Universitățile României",
+    "summary": "Expansiunea de după Revoluție, universitățile private, bacalaureatul, finanțarea, utilitatea diplomelor și clasamentele internaționale.",
+    "link_label": "Citește partea a VI-a →",
+    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/universitatile-romaniei-1990-2026\" aria-label=\"Citește partea a VI-a: Universitățile României\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">STUDII TERȚIARE · EUROSTAT 2025</span><span class=\"pisa-metric-value\">≈23%</span><span class=\"pisa-metric-description\">dintre tinerii de 25–34 de ani din România au studii terțiare</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>44,8%</strong> media UE</span><span><strong>45%</strong> ținta UE 2030</span></div><span class=\"pisa-metric-source\">Sursa: Eurostat · valoare națională rotunjită</span></div></a>"
   }
 ]

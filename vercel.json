@@ -356,6 +356,11 @@
       "source": "/en/projects/facem-loc.html",
       "destination": "/en/projects/facem-loc",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/universitatile-romaniei-1990-2026.html",
+      "destination": "/proiecte/universitatile-romaniei-1990-2026",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -681,6 +686,10 @@
     {
       "source": "/en/projects/facem-loc",
       "destination": "/en/projects/facem-loc.html"
+    },
+    {
+      "source": "/proiecte/universitatile-romaniei-1990-2026",
+      "destination": "/proiecte/universitatile-romaniei-1990-2026.html"
     }
   ]
 }
