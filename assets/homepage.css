@@ -53,3 +53,26 @@
 .olympiad-series-card:focus-within{border-color:var(--blue)}
 .olympiad-series-card a:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
 @media(max-width:700px){.olympiad-series{margin:26px auto 32px}.olympiad-series-grid{grid-template-columns:1fr;gap:18px}.olympiad-series-content{padding:18px 20px 15px}.olympiad-series-card h3{font-size:1.4rem}}
+
+/* PISA: third entry in the education series. All cards retain an identical cover ratio. */
+.olympiad-series-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pisa-card-cover{container-type:inline-size;display:flex;overflow:hidden}
+.pisa-metric-cover{box-sizing:border-box;width:100%;display:flex;flex-direction:column;justify-content:center;gap:6px;background:#f7f3e9;color:#172c38;padding:13px 17px;position:relative;font-family:Arial,Helvetica,sans-serif;text-decoration:none;line-height:1.18}
+.pisa-metric-cover::before{content:"";display:block;height:4px;width:70px;background:linear-gradient(90deg,#174e68 33%,#e2ae53 33%,#e2ae53 66%,#a3462f 66%);margin-bottom:4px}
+.pisa-metric-top{font-size:12px;font-weight:700;letter-spacing:.05em;color:#52616a}
+.pisa-metric-value{font-size:clamp(2.4rem,5vw,4rem);font-weight:750;letter-spacing:-.04em;color:#174e68;line-height:1}
+.pisa-metric-description{font-size:13px;font-weight:600;line-height:1.2;max-width:40ch}
+.pisa-metric-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-top:1px solid #b9c4c1;padding-top:7px}
+.pisa-metric-row span{font-size:11px;color:#52616a;line-height:1.16;min-width:0}
+.pisa-metric-row strong{display:block;color:#172c38;font-size:16px;line-height:1.1}
+.pisa-metric-source{font-size:10px;color:#52616a}
+.pisa-card-cover .pisa-metric-cover{gap:clamp(3px,1.3cqi,6px);padding:clamp(10px,3cqi,20px)}
+.pisa-card-cover .pisa-metric-value{font-size:clamp(2rem,14cqi,3.3rem)}
+.pisa-card-cover .pisa-metric-description{font-size:clamp(11px,3.6cqi,14px)}
+.pisa-card-cover .pisa-metric-top{font-size:clamp(10px,3.1cqi,13px)}
+.pisa-card-cover .pisa-metric-cover::before{height:3px;margin-bottom:0}
+.pisa-card-cover .pisa-metric-row{padding-top:5px}
+.pisa-card-cover .pisa-metric-row strong{font-size:clamp(14px,4.5cqi,19px)}
+.pisa-card-cover .pisa-metric-source{font-size:10px}
+@media(max-width:900px){.olympiad-series-grid{grid-template-columns:1fr;gap:18px}.olympiad-series-card{max-width:660px;width:100%;justify-self:center}.olympiad-series-content{padding:20px 23px}}
+@media(max-width:380px){.pisa-card-cover .pisa-metric-cover{gap:3px}.pisa-card-cover .pisa-metric-row span{font-size:10px}.pisa-card-cover .pisa-metric-source{font-size:9px}}
