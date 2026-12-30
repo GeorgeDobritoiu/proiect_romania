@@ -11,7 +11,7 @@ DOMAIN='https://proiectromania.ro'
 PATH='/dosar/scoala-romaneasca'
 URL=DOMAIN+PATH
 TITLE='Dosarul Școala românească'
-DESCRIPTION='Olimpiade internaționale, PISA, profesori, reforma educației și universități: analize, date și propuneri pentru viitorul educației românești.'
+DESCRIPTION='Olimpiade internaționale, PISA, profesori, reforma educației, universități și studii avansate: analize, date și propuneri pentru viitorul educației românești.'
 IMAGE=DOMAIN+'/assets/img/dosar-scoala-romaneasca.png'
 FB='https://www.facebook.com/sharer/sharer.php?u='+quote(URL,safe='')
 DATA=ROOT/'data/educatie.json'

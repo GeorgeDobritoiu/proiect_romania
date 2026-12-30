@@ -361,6 +361,11 @@
       "source": "/proiecte/universitatile-romaniei-1990-2026.html",
       "destination": "/proiecte/universitatile-romaniei-1990-2026",
       "statusCode": 301
+    },
+    {
+      "source": "/proiecte/masterat-doctorat-romania-1990-2026.html",
+      "destination": "/proiecte/masterat-doctorat-romania-1990-2026",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -690,6 +695,10 @@
     {
       "source": "/proiecte/universitatile-romaniei-1990-2026",
       "destination": "/proiecte/universitatile-romaniei-1990-2026.html"
+    },
+    {
+      "source": "/proiecte/masterat-doctorat-romania-1990-2026",
+      "destination": "/proiecte/masterat-doctorat-romania-1990-2026.html"
     }
   ]
 }
