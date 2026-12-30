@@ -19,7 +19,7 @@ menu?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{if(
 function addPageSharing() {
   const canonical = document.querySelector('link[rel="canonical"]');
   const url = new URL(canonical?.href || location.href);
-  const isArticle = /^\/(?:proiecte|initiative-cetatenesti|en\/projects|audit|oportunitati-de-finantare)\/[^/]+\/?$/.test(url.pathname);
+  const isArticle = /^\/(?:proiecte|initiative-cetatenesti|en\/projects|audit|dosar|oportunitati-de-finantare)\/[^/]+\/?$/.test(url.pathname);
   const heading = document.querySelector('main h1') || document.querySelector('h1');
   if (!isArticle || !heading) return;
 
