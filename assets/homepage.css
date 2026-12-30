@@ -76,3 +76,14 @@
 .pisa-card-cover .pisa-metric-source{font-size:10px}
 @media(max-width:900px){.olympiad-series-grid{grid-template-columns:1fr;gap:18px}.olympiad-series-card{max-width:660px;width:100%;justify-self:center}.olympiad-series-content{padding:20px 23px}}
 @media(max-width:380px){.pisa-card-cover .pisa-metric-cover{gap:3px}.pisa-card-cover .pisa-metric-row span{font-size:10px}.pisa-card-cover .pisa-metric-source{font-size:9px}}
+
+/* Education series: five covers, same ratio and two centred final cards. */
+.education-metric .education-metric-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pisa-card-cover .education-metric .pisa-metric-value{font-size:clamp(1.85rem,12cqi,3rem)}
+.education-metric .pisa-metric-source{overflow-wrap:anywhere}
+@media(min-width:901px){
+  .olympiad-series-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .olympiad-series-card{grid-column:span 2}
+  .olympiad-series-grid:has(> .olympiad-series-card:nth-child(5):last-child) > .olympiad-series-card:nth-child(4){grid-column:2 / span 2}
+  .olympiad-series-grid:has(> .olympiad-series-card:nth-child(5):last-child) > .olympiad-series-card:nth-child(5){grid-column:4 / span 2}
+}
