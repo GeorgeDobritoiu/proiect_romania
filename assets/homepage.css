@@ -127,3 +127,9 @@
 .education-hub-section-heading h2{margin:0}
 .education-hub-section-heading p{color:var(--muted);font-size:.9rem;margin:0}
 @media(max-width:760px){.education-hub-section-heading{display:block}.education-hub-section-heading p{margin-top:6px}.education-hub-share{align-items:flex-start}}
+
+
+/* Research navigation: preserve a single row on large screens and use the existing accessible mobile menu at narrower widths. */
+@media(min-width:1201px) and (max-width:1450px){.site-header .site-nav{gap:15px}.site-header .site-nav>a,.site-header .nav-projects>summary{font-size:14px}.site-header .site-nav>a.nav-cta{padding:11px 14px}.site-header{gap:15px}}
+@media(min-width:1001px) and (max-width:1200px){.site-header{flex-wrap:wrap}.site-header .languages{order:1;margin-left:auto}.site-header .menu-toggle{display:block;order:2;margin-left:0;border:1px solid var(--line);padding:9px 12px;background:transparent;color:var(--ink);border-radius:3px;font-size:13px;min-height:44px}.site-header .site-nav{order:3;width:100%;margin:0;flex-direction:column;align-items:stretch;gap:0}.js .site-header .site-nav:not(.is-open){display:none}.site-header .site-nav>a,.site-header .nav-projects>summary{font-size:15px;padding:12px 0}.nav-project-panel{position:static;width:100%;box-shadow:none;border:0;border-left:2px solid var(--line);padding:0 16px}.nav-project-panel a{padding:8px 0}}
+.directory-research-link{margin:1rem 0 1.4rem;font-weight:650}

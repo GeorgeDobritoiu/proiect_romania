@@ -15,8 +15,8 @@ ITEMS=[
 ('/initiative-cetatenesti/oradea-refoloseste',None,'mediu','Oradea ReFolosește','Oradea ReFolosește','O a doua viață pentru obiectele utile.','A second life for useful objects.','Inițiativă cetățenească documentată',None),
 ('/initiative-cetatenesti/statii-verzi-oradea',None,'mediu','Stații verzi în Oradea','Green bus stops in Oradea','Propunere pentru stații de transport public mai verzi.','A proposal for greener public transport stops.','Inițiativă cetățenească documentată',None),
 ('/initiative-cetatenesti/biciclete-securizate-oradea',None,'mediu','Biciclete în siguranță','Secure bicycle parking','Un pilot propus în cartierul Nufărul, Oradea.','A proposed pilot in the Nufărul neighbourhood, Oradea.','Inițiativă cetățenească documentată',None),
-('/initiative-cetatenesti/facem-loc-urbanizehub',None,'mediu','FACEM LOC','FACEM LOC','Două piațete testate împreună cu vecinii.','Two public squares shaped with local residents.','UrbanizeHub',None),
-('/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid',None,'mediu','Grădina Comunitară Icoanei-Ioanid','Icoanei-Ioanid Community Garden','Vecinii propun o grădină comunitară de 900 m² în București.','Residents propose a 900 m² community garden in Bucharest.','Grupul de Inițiativă Civică Icoanei-Ioanid',None),
+('/initiative-cetatenesti/facem-loc-urbanizehub','/en/projects/facem-loc','mediu','FACEM LOC','FACEM LOC','Două piațete propuse pentru testare; finalist, neselectat pentru finanțare în ediția 2026.','Two proposed public squares; shortlisted, not selected in this funding round.','UrbanizeHub',None),
+('/initiative-cetatenesti/gradina-comunitara-icoanei-ioanid','/en/projects/ioanid-community-garden','mediu','Grădina Comunitară Icoanei-Ioanid','Icoanei-Ioanid Community Garden','Grădină comunitară de 900 m², selectată pentru finanțare la 11 decembrie 2026.','A 900 m² community garden selected for funding on 11 December 2026.','Grupul de Inițiativă Civică Icoanei-Ioanid',None),
 ('/initiative-cetatenesti/gradini-asumate',None,'mediu','Grădini asumate','Community garden stewardship','Vecinii îngrijesc natura din cartier.','Neighbours care for local green spaces.','Inițiativă cetățenească documentată',None),
 ('/initiative-cetatenesti/spatiuviu-mihalache126',None,'mediu','SpațiuViu@Mihalache126','SpațiuViu@Mihalache126','O grădină construită împreună cu locatarii.','A garden developed together with residents.','Inițiativă cetățenească documentată',None),
 ('https://www.banipartide.ro/',None,'democratie','Banii Partidelor','Banii Partidelor','Explorează finanțarea partidelor și a campaniilor.','Explore political party and campaign financing.','Expert Forum',None),
@@ -122,3 +122,7 @@ print('Navigation applied:',len(changed),'pages')
 # Preserve the fundraising directory and grouped funding menu on future rebuilds.
 import runpy
 runpy.run_path(str(P/'tools/site/support.py'), run_name='__main__')
+
+
+# Keep the bilingual editorial dossiers, dated updates and navigation in sync.
+runpy.run_path(str(P/'tools/site/editorial_refresh.py'), run_name='__main__')
