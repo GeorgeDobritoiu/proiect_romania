@@ -19,7 +19,7 @@ Reforma curriculară liceală a început deja odată cu noua generație de clasa
 
 ### Actualizare — 1 ianuarie 2027
 
-Episodul ordonanței de final de an arată de ce stabilitatea regulilor de recrutare contează pentru o reformă multianuală. Potrivit Edupedu (31 decembrie 2026), excepția pentru posturile didactice de predare a fost restabilită înainte de publicarea OUG nr. 72/30.12.2026. Textul legislativ integral nu a fost verificat independent; de aceea nu prezentăm titularizarea din 2027 ca anulată. [Sursa](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
+Episodul ordonanței de final de an arată de ce stabilitatea regulilor de recrutare contează pentru o reformă multianuală. Potrivit Edupedu (31 decembrie 2026), excepția pentru posturile didactice de predare a fost restabilită înainte de publicarea OUG nr. 72/30.12.2026. Publicarea OUG în Monitorul Oficial, Partea I, nr. 1080 din 31 decembrie 2026 a fost confirmată în indexul oficial; textul integral nu a putut fi consultat. Conform relatării de presă, titularizarea din 2027 nu este blocată prin această măsură, sub rezerva încadrării în bugetul aprobat. [Sursa](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
 
 ## 2. Ce putem învăța din alte țări și din cercetare?
 
