@@ -69,6 +69,10 @@ Prin urmare, poate exista o încadrare ulterioară pe un alt temei și cu o nou�
 
 O altă situație merită atenție: art. 27 alin. (6) lit. c–e permite unor titulari/debutanți desemnați pentru completarea normei să acopere în anumite condiții ore care nu corespund specializării diplomei. În gimnaziul urban, până la o treime din normă în aceeași arie curriculară; în rural, până la jumătate, inclusiv la alte discipline decât cele corespunzătoare specializării. [11] Acest mecanism nu este identic cu încadrarea unei persoane fără studii adecvate pe întregul post. Trebuie măsurată și ponderea orelor efectiv predate de persoane cu pregătire corespunzătoare materiei.
 
+### Actualizare — 1 ianuarie 2027: titularizarea
+
+Potrivit relatării Edupedu din 31 decembrie 2026, OUG 54/2026, publicată la 19 decembrie, excepta posturile didactice de predare de la suspendarea angajărilor în 2027. Varianta transmisă presei după ședința Guvernului din 30 decembrie elimina această excepție; forma publicată a OUG nr. 72/30.12.2026 ar fi restabilit-o prin art. 13, care modifică art. 42 alin. (2) din OUG 54/2026. Astfel, potrivit textului reprodus de Edupedu, concursurile de titularizare nu sunt blocate prin această măsură, cu respectarea bugetului aprobat și a condițiilor aplicabile. Nu am verificat încă independent textul integral în Monitorul Oficial. Succesiunea variantelor ilustrează riscul impredictibilității pentru candidați și școli, nu o anulare definitivă a concursului. [Edupedu, 31 decembrie 2026](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
+
 ## 5. Revoluția digitală a început deja
 
 TALIS 2024 oferă un punct de plecare care schimbă presupunerea că profesorii români nu folosesc AI.

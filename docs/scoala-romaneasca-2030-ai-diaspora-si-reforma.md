@@ -17,6 +17,10 @@ Comisia Europeană a consemnat, la 16 noiembrie 2026, 98.018 cadre didactice în
 
 Reforma curriculară liceală a început deja odată cu noua generație de clasa a IX-a în anul școlar 2026–2027. La 30 aprilie 2026 ministerul a anunțat 320 de programe aprobate, suplimentar celor 90 aprobate anterior. [4] Există și un cadru național al competențelor digitale ale elevilor. [5] Propunerea noastră este să sprijinim aceste reforme și să examinăm unde trebuie actualizate competențele, nu să pretindem că România pornește de la zero.
 
+### Actualizare — 1 ianuarie 2027
+
+Episodul ordonanței de final de an arată de ce stabilitatea regulilor de recrutare contează pentru o reformă multianuală. Potrivit Edupedu (31 decembrie 2026), excepția pentru posturile didactice de predare a fost restabilită înainte de publicarea OUG nr. 72/30.12.2026. Textul legislativ integral nu a fost verificat independent; de aceea nu prezentăm titularizarea din 2027 ca anulată. [Sursa](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
+
 ## 2. Ce putem învăța din alte țări și din cercetare?
 
 **Estonia.** Programul AI Leap a lansat un experiment de introducere a inteligenței artificiale în învățământul liceal, cu instrumente disponibile prin program și sprijin pentru profesori. Fișa programului din aprilie 2026 indică un buget de aproximativ 4 milioane EUR, cofinanțat 50/50, pentru o primă etapă cu circa 20.000 de elevi și 4.800 de profesori. Ministerul estonian prezintă continuarea pentru anul școlar 2026–2027. [6] Lecția pentru România este modelul de acces organizat și formare, nu presupunerea că finanțarea sau rezultatele pot fi copiate automat. Cifrele estoniene sunt bugetul și dimensiunea unei etape, nu un cost individual pentru licență ori o dovadă de impact.
