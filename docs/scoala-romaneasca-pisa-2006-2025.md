@@ -169,9 +169,9 @@ OCDE face însă o distincție esențială: scăderea la lectură între 2022 ș
 
 În același interval de zece ani, ponderea elevilor sub nivelul 2 a crescut cu 12 puncte procentuale la matematică, nouă la lectură și șapte la științe. [1]
 
-**O nuanță care schimbă interpretarea:** acoperirea PISA a crescut de la 72% din populația de 15 ani în 2006 la 76% în 2022, iar în 2025 a rămas la 76%. OCDE arată în nota din 2022 că extinderea accesului la școala secundară către grupuri anterior marginalizate face evoluția anterioară mai favorabilă decât sugerează simpla comparație a mediilor. Un sistem care include mai mulți elevi vulnerabili poate avea temporar o medie mai mică fără ca învățarea tuturor să se fi deteriorat. Nu avem însă temei să explicăm integral reculul recent prin această schimbare. [7][8]
+**O nuanță care schimbă interpretarea:** acoperirea PISA a oscilat: 72% din populația de 15 ani în 2006, 66% în 2012, 75% în 2015, 73% în 2018 și 76% în 2022 și 2025. Raportul național PISA 2022 documentează aceste variații. Comparația cu 2012 impune prudență; acoperirea din 2015 și 2025 este mai apropiată. OCDE arată în nota din 2022 că extinderea accesului la școala secundară către grupuri anterior marginalizate face evoluția anterioară mai favorabilă decât sugerează simpla comparație a mediilor. Un sistem care include mai mulți elevi vulnerabili poate avea temporar o medie mai mică fără ca învățarea tuturor să se fi deteriorat. Nu avem însă temei să explicăm integral reculul recent prin această schimbare. [7][8][38]
 
-Nu putem, prin urmare, atribui declinul unei singure reforme, pandemiei sau unui anumit ministru. Comparația arată însă că progresele obținute în prima parte a perioadei analizate nu au fost consolidate suficient.
+Nu putem, prin urmare, atribui declinul unei singure reforme, pandemiei sau unui anumit ministru. Scorurile din 2025 sunt semnificativ mai mici decât cele din 2015 la matematică și lectură, dar nu la științe.
 
 ## 4. Cum arată România lângă alte țări?
 
@@ -364,7 +364,7 @@ Dar rezultatele PISA arată de ce excelența nu poate fi singurul criteriu după
 
 Pentru Proiect România, întrebarea următoare nu este numai „Câte medalii câștigăm?”, ci și „Câți copii primesc o șansă reală să reușească?”.
 
-Ce se întâmplă după liceu este o altă parte a poveștii. Vom analiza separat evoluția universităților românești și locul lor în cercetarea internațională, ținând cont că ierarhiile universitare măsoară alte dimensiuni decât PISA și nu pot fi deduse direct din rezultatele școlare.
+În [partea a IV-a](/proiecte/profesorul-si-scoala-romaneasca-1969-2026) analizăm profesorii, pregătirea și condițiile de predare. [Partea a VI-a](/proiecte/universitatile-romaniei-1990-2026) urmărește evoluția universităților și cercetarea internațională; clasamentele universitare nu se deduc din scorurile PISA.
 
 ---
 
@@ -416,4 +416,6 @@ Ce se întâmplă după liceu este o altă parte a poveștii. Vom analiza separa
 
 [37] [Edupedu — Ratele de participare TIMSS 2023 și răspunsurile IEA și Universității din București](https://www.edupedu.ro/exclusiv-romania-a-avut-rate-de-participare-sub-limitele-acceptabile-la-timss-2023-singurul-studiu-international-care-a-semnalat-performante-bune-pentru-elevii-romani-de-clasa-a-iv/) — reproduce datele tehnice ale studiului, pentru care accesul direct la fișierele IEA nu a putut fi confirmat în documentarea noastră.
 
-Datele au fost consultate în 29–30 decembrie 2026. Procentele și scorurile PISA sunt estimări pentru populațiile reprezentate de eșantioane; diferențele între estimări rotunjite pot diferi marginal de variațiile calculate de OCDE pe valori nerotunjite. PISA nu acoperă automat întreaga populație de 15 ani. Afirmațiile despre semnificația statistică a tendințelor sunt cele ale OCDE; comparațiile descriptive din tabele nu constituie teste suplimentare. Recomandările din secțiunea 10 sunt propuneri editoriale ale Proiect România, nu constatări cauzale ale PISA. Documentarea editorială a fost confruntată cu analize independente ale modelelor Claude și Gemini; afirmațiile din articol sunt păstrate numai în măsura în care au fost verificate în sursele indicate.
+[38] [Raportul național PISA 2022 — rate de acoperire](https://www.edu.ro/sites/default/files/_fi%C8%99iere/studii%20si%20analize/PISA_2022_Raport_national_RO.pdf#page=29).
+
+Datele au fost consultate în 29–30 decembrie 2026 și actualizate la 2 ianuarie 2027. Procentele și scorurile PISA sunt estimări pentru populațiile reprezentate de eșantioane; diferențele între estimări rotunjite pot diferi marginal de variațiile calculate de OCDE pe valori nerotunjite. PISA nu acoperă automat întreaga populație de 15 ani. Afirmațiile despre semnificația statistică a tendințelor sunt cele ale OCDE; comparațiile descriptive din tabele nu constituie teste suplimentare. Recomandările din secțiunea 10 sunt propuneri editoriale ale Proiect România, nu constatări cauzale ale PISA. Documentarea editorială a fost confruntată cu analize independente ale modelelor Claude și Gemini; afirmațiile din articol sunt păstrate numai în măsura în care au fost verificate în sursele indicate.

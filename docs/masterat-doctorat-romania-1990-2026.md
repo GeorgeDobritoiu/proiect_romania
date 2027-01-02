@@ -44,7 +44,7 @@ Sursa: [CNFIS, Raport public 2015, tabelul 3.1, p. 67](https://www.cnfis.ro/wp-c
 
 ## 3. Câți oameni urmează astăzi aceste studii?
 
-Raportul Ministerului Educației și Cercetării privind starea învățământului superior 2024–2025 reproduce date INS. Folosim tabelul pentru masterat și tabelul detaliat 19 pentru doctorat, care separă postdoctoratul. Atenție: tabelul general din același raport grupează în anumite rânduri doctoratul cu programele postdoctorale. Nu lipim seria CNFIS de seria INS: acoperirea diferă.
+Raportul Ministerului Educației și Cercetării privind starea învățământului superior 2024–2025 reproduce date INS. Folosim tabelul pentru masterat și tabelul detaliat 19 pentru doctorat, care separă postdoctoratul. Atenție: tabelul general din același raport grupează în anumite rânduri doctoratul cu programele postdoctorale. Nu lipim seria CNFIS de seria INS: acoperirea diferă. În 2024/2025, totalul MEC de 568.608 include 432.907 la licență, 112.039 la masterat, 20.773 la doctorat, 50 în programe postdoctorale și 2.839 în alte programe postuniversitare. Cele trei cicluri însumează 565.719; diferența de 2.889 provine din ultimele două categorii.
 
 | An universitar | Masteranzi, total | Doctoranzi (fără postdoctorat) |
 |---|---:|---:|
@@ -68,7 +68,7 @@ Sursa: [MEC, Raport 2024–2025, tabelele 14 și 19](https://edu.ro/sites/defaul
 | Masterat | 103.022 | 9.017 | 112.039 |
 | Doctorat | 20.500 | 273 | 20.773 |
 
-Aproape 92% dintre masteranzi și 98,7% dintre doctoranzi erau în sectorul public. În consecință, discuția despre calitatea pregătirii doctorale trebuie să privească în primul rând instituțiile publice, fără a confunda forma de proprietate cu performanța. Raportul consemnează pentru 2024/25 aproximativ 26% dintre doctoranzi în inginerie, prelucrare și construcții și aproape 25% în sănătate și asistență socială. Doctoratul românesc nu este doar despre politicieni și drept: o parte substanțială se află în științe și domenii aplicative.
+Aproape 92% dintre masteranzi și 98,7% dintre doctoranzi erau în sectorul public. În consecință, discuția despre calitatea pregătirii doctorale trebuie să privească în primul rând instituțiile publice datorită ponderii lor în populația doctorală, nu pentru că ar exista dovezi de calitate inferioară. Raportul consemnează pentru 2024/25 aproximativ 26% dintre doctoranzi în inginerie, prelucrare și construcții și aproape 25% în sănătate și asistență socială. Aproximativ jumătate dintre doctoranzi sunt în cele două grupe de domenii.
 
 ### Câte diplome sunt obținute?
 
@@ -84,7 +84,7 @@ Ce ne interesează pentru 2027: bugetul efectiv pe domeniu și instituție, burs
 
 ## 5. Problema reală a abandonului
 
-Un studiu UEFISCDI publicat în 2022 asupra abandonului universitar arată că, în cohorta doctorală care a început în 2015, rata de abandon calculată conform definiției autorilor era de 70%; urmărind cohorta până în martie 2022, rata consolidată depășea 63,5%. De asemenea, o proporție importantă finalizează după durata teoretică a programului. Acest rezultat istoric este alarmant, dar nu poate fi transformat într-o rată pentru toate generațiile sau pentru anul 2026. [UEFISCDI, Abandonul în învățământul superior, pp. 94–100](https://pocu-intl.uefiscdi.ro/images/Rezultate/A1.2_Studiu_abandon%20universitar_format_edit.pdf).
+Studiul UEFISCDI din 2022 urmărește 4.941 de doctoranzi înscriși pentru prima dată în 2015. Conform tabelelor 76–77, 3.459 (70,01%) nu finalizaseră în durata programului (3 sau 4 ani) plus doi ani. Până în martie 2022, 3.147 (63,69%) nu susținuseră teza, iar 1.794 (36,31%) o susținuseră. Aceasta este nefinalizarea în intervalul observat, nu o măsură a abandonului definitiv. Acest rezultat istoric este alarmant, dar nu poate fi transformat într-o rată pentru toate generațiile sau pentru anul 2026. [UEFISCDI, Abandonul în învățământul superior, pp. 94–100](https://pocu-intl.uefiscdi.ro/images/Rezultate/A1.2_Studiu_abandon%20universitar_format_edit.pdf).
 
 Problema nu este un procent abstract. Un doctorand poate renunța din lipsă de finanțare, îndrumare insuficientă, acces dificil la infrastructură, responsabilități familiale, probleme de sănătate, schimbarea carierei sau un proiect imposibil de realizat la termen. Acestea sunt explicații plauzibile, nu cauze cuantificate de noi. Abandonul nu înseamnă automat lipsă de competență, iar prelungirea nu dovedește lipsă de profesionalism.
 
@@ -100,7 +100,7 @@ Ar fi necesară urmărirea absolvenților la 1, 3 și 5 ani: ocupare, relevanța
 
 ## 7. România în context european: cercetarea trebuie să aibă unde să se întâmple
 
-Standardele comune de calificare facilitează mobilitatea, dar nu egalizează resursele, condițiile de muncă și oportunitățile. Conform [Eurostat, Key figures on Europe 2026, p. 57](https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75?t=1783516860702&version=2.1#page=59), cheltuielile totale pentru cercetare-dezvoltare în 2024 reprezentau 0,46% din PIB în România, față de 2,24% în UE și 3,56% în Suedia. Comunicatul [Eurostat din 8 decembrie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-1) arată pentru 2025 aproximativ 0,5% în România și 2,2% în UE. Aceste cifre includ sectorul public și privat; nu sunt cheltuieli exclusive pentru universități sau burse.
+Standardele comune de calificare facilitează mobilitatea, dar nu egalizează resursele, condițiile de muncă și oportunitățile. Conform [Eurostat, Key figures on Europe 2026, p. 57 (pagina 59 din PDF)](https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75?t=1783516860702&version=2.1#page=59), cheltuielile totale pentru cercetare-dezvoltare în 2024 reprezentau 0,46% din PIB în România, față de 2,24% în UE și 3,56% în Suedia. Comunicatul [Eurostat din 8 decembrie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-1) arată pentru 2025, cu date preliminare, aproximativ 0,5% în România și 2,2% în UE. Aceste cifre includ sectorul public și privat; nu sunt cheltuieli exclusive pentru universități sau burse.
 
 În Regatul Unit, de pildă, traseele de master predat și master de cercetare, doctoratul și finanțarea prin granturi au propriile reguli instituționale. Comparația utilă nu este dacă un doctorat dintr-o țară este prin definiție superior, ci ce timp de cercetare, acces la infrastructură, supervizare și perspectivă profesională primește candidatul. Un doctorat românesc bun poate produce cercetare de nivel internațional, iar subfinanțarea nu justifică abaterile de integritate.
 
@@ -144,7 +144,7 @@ Masteratul și doctoratul au sens dacă produc competențe, contribuții origina
 [8] [CNFIS, Raport public 2015, tabelul 3.1 — versiunea online](https://www.cnfis.ro/wp-content/uploads/flipbook/files/basic-html/page67.html).
 [9] [UEFISCDI, Abandonul în învățământul superior, pp. 94–100](https://pocu-intl.uefiscdi.ro/images/Rezultate/A1.2_Studiu_abandon%20universitar_format_edit.pdf).
 [10] [UEFISCDI, EUROGRADUATE 2022 – raport național](https://uefiscdi.gov.ro/resource-869003-20240415_Raport-national.pdf).
-[11] [Eurostat, Key figures on Europe 2026, p. 57](https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75?t=1783516860702&version=2.1#page=59).
+[11] [Eurostat, Key figures on Europe 2026, p. 57 (pagina 59 din PDF)](https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75?t=1783516860702&version=2.1#page=59).
 [12] [Eurostat din 8 decembrie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-1).
 
 Sursele primare și rapoartele sunt legate direct în text: CNRED și MEC (terminologie, reguli); CNFIS, Raport public 2015, tabel 3.1 (stocuri în instituții de stat); MEC/INS, Raport 2024–2025, tabelele 14, 19 și 25 și secțiunile de absolvenți (stocuri și fluxuri); UEFISCDI (abandon și EUROGRADUATE); Eurostat (cheltuieli de cercetare). Proiect România a utilizat ChatGPT, Claude și Gemini ca instrumente de documentare și verificare editorială; niciun răspuns AI nu constituie sursă statistică ori juridică. Sursele publice au prioritate, iar lacunele și propunerile sunt marcate distinct. Corecții și completări: [contact](/contact).

@@ -5,25 +5,23 @@
 
 *Înainte de a cumpăra o nouă generație de tehnologie, România trebuie să hotărască ce fel de educație dorește. Inteligența artificială poate fi un instrument al profesorilor și al elevilor, dar nu poate înlocui lectura, matematica, disciplina intelectuală ori un profesor bine pregătit. Propunem un program testabil, cu buget transparent, în care școlile din România colaborează cu universitățile și cu specialiștii din diaspora.*
 
+**Prioritate:** recuperarea competențelor de bază și sprijinul remedial din partea a III-a rămân prioritare. Bugetul de aici testează fezabilitatea unei intervenții complementare, nu propune înlocuirea ori reducerea bugetului remedial. Ordinea finanțării se decide pe baza eficacității și costului comparativ.
+
 ## 1. De ce este nevoie de o reformă care începe cu profesorul?
 
 În [analiza Proiect România despre PISA](https://proiectromania.ro/proiecte/scoala-romaneasca-pisa-2006-2025) și în articolul despre profesorul român am urmărit două realități care coexistă: performanța de elită și dificultatea sistemului de a garanta competențe fundamentale tuturor copiilor.
 
-În PISA 2025, 38,5% dintre elevii testați în România nu au atins nivelul 2 în niciunul dintre cele trei domenii evaluate. Eșantionul reprezenta circa 76% din populația de 15 ani din țară; procentul nu trebuie extrapolat automat la toți adolescenții. Aproximativ 40% dintre elevii testați declarau utilizarea săptămânală a AI pentru activitățile școlare investigate. [1]
+În PISA 2025, 38,5% dintre elevii de 15 ani reprezentați de eșantionul din România nu au atins nivelul 2 în niciunul dintre cele trei domenii evaluate. Eșantionul reprezenta circa 76% din populația de 15 ani din țară; procentul nu trebuie extrapolat automat la toți adolescenții. 40% dintre elevii reprezentați declarau că folosesc chatboți AI pentru a învăța cel puțin o dată pe săptămână (46% media OCDE). [1]
 
-Nu este adevărat că profesorii români, în bloc, refuză tehnologia. În TALIS 2024, 46% dintre profesorii de gimnaziu din România au declarat că folosiseră AI în activitatea profesională, față de 36% în media OCDE. Dintre cei care nu utilizaseră AI, 58% indicau lipsa cunoștințelor și deprinderilor necesare, iar 39% infrastructura insuficientă. [2] Prin urmare, o reformă serioasă nu se bazează pe stigmatizarea unei generații, ci pe sprijin diferențiat, acces, mentorat și timp de lucru.
+Nu este adevărat că profesorii români, în bloc, refuză tehnologia. În TALIS 2024, 46% dintre profesorii de gimnaziu din România au declarat că folosiseră AI în activitatea profesională, față de 36% în media OCDE. Dintre cei care nu utilizaseră AI în predare în ultimele 12 luni, 58% indicau lipsa cunoștințelor și deprinderilor necesare, iar 39% infrastructura insuficientă. [2] Prin urmare, o reformă serioasă nu se bazează pe stigmatizarea unei generații, ci pe sprijin diferențiat, acces, mentorat și timp de lucru.
 
 Comisia Europeană a consemnat, la 16 noiembrie 2026, 98.018 cadre didactice în ținta PNRR de formare în pedagogie digitală (față de 100.000 planificate), inclusiv 36.362 din mediul rural și 20.367 din medii dezavantajate; categoriile se pot suprapune. Abaterea de 1,98% a fost acceptată în evaluarea țintei 480. Aceeași anexă consemnează 4.199 de instituții educaționale echipate cu laboratoare informatice din 4.300 planificate, la jalonul 482. [3] Avem, astfel, o bază de investiții pentru continuare, nu dovada că 98.018 profesori stăpânesc AI sau că elevii lor învață mai bine. Prima măsură este inventarierea, nu recumpărarea.
 
 Reforma curriculară liceală a început deja odată cu noua generație de clasa a IX-a în anul școlar 2026–2027. La 30 aprilie 2026 ministerul a anunțat 320 de programe aprobate, suplimentar celor 90 aprobate anterior. [4] Există și un cadru național al competențelor digitale ale elevilor. [5] Propunerea noastră este să sprijinim aceste reforme și să examinăm unde trebuie actualizate competențele, nu să pretindem că România pornește de la zero.
 
-### Actualizare — 1 ianuarie 2027
+### Actualizat — 2 ianuarie 2027
 
-Episodul ordonanței de final de an arată de ce stabilitatea regulilor de recrutare contează pentru o reformă multianuală. Potrivit Edupedu (31 decembrie 2026), excepția pentru posturile didactice de predare a fost restabilită înainte de publicarea OUG nr. 72/30.12.2026. Publicarea OUG în Monitorul Oficial, Partea I, nr. 1080 din 31 decembrie 2026 a fost confirmată în indexul oficial; textul integral nu a putut fi consultat. Conform relatării de presă, titularizarea din 2027 nu este blocată prin această măsură, sub rezerva încadrării în bugetul aprobat. [Sursa](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
-
-### 2 ianuarie 2027 — verificarea textului publicat
-
-Verificarea exemplarului integral al Monitorului Oficial, Partea I, nr. 1080/31.12.2026, p. 9, confirmă că art. 13 pct. 1 din OUG 72/2026 menține excepția pentru posturile didactice de predare în art. 42 alin. (2) lit. a) din OUG 54/2026, cu încadrarea în cheltuielile de personal aprobate prin buget. Titularizarea 2027 nu este blocată prin suspendarea generală, dar numărul posturilor și finanțarea rămân condiționate. Concluzia relatării Edupedu este confirmată. Exemplarele sunt găzduite de terți; accesul direct pe site-ul Monitorului Oficial sau pe Portalul Legislativ nu a fost încă confirmat. [Monitorul Oficial, PDF integral, p. 9 (copie SN PPC)](https://snppc.ro/uploads/blog/upload/oug-72-2026.pdf#page=9) · [A doua copie PDF (Acta Diurna)](https://actadiurna.ro/api/mof/files/1080/2026#page=9).
+Titularizarea din 2027 nu este blocată de suspendarea generală a angajărilor, dar disponibilitatea posturilor, metodologia, calendarul și cheltuielile aprobate rămân condiții aplicabile. Excepția pentru posturile de predare a fost păstrată în forma publicată a OUG 72/2026; numai varianta transmisă presei o omitea. [Cronologia, documentele și limitele verificării în partea a IV-a](/proiecte/profesorul-si-scoala-romaneasca-1969-2026#actualizare-titularizare-2027).
 
 ## 2. Ce putem învăța din alte țări și din cercetare?
 
@@ -101,7 +99,7 @@ Bugetele de mai jos sunt **simulări Proiect România**, nu devize oficiale, pre
 | Durată totală | 6 luni | 18 luni | 12 luni de operare |
 | **Cost total estimat** | **201.940 EUR** | **1.524.900 EUR** | **5.547.600 EUR** |
 
-Varianta A testează pregătirea profesorilor, contractele, securitatea și lecțiile mediate de profesor; fără conturi de elev. B include 12 luni de operare și șase luni de urmărire/evaluare, cu până la 50 de școli de comparație care rămân în învățământul obișnuit. Numărul de școli se definitivează prin calcul de putere statistică înainte de selecție. C nu este o extindere națională, ci un prag regional condiționat de rezultatele B. Nu extrapolăm mecanic la întreaga țară.
+Varianta A testează pregătirea profesorilor, contractele, securitatea și lecțiile mediate de profesor; fără conturi de elev. B include 12 luni de operare și șase luni de urmărire/evaluare, cu până la 50 de școli de comparație care rămân în învățământul obișnuit. Numărul de școli se definitivează prin calcul de putere statistică înainte de selecție. C nu este o extindere națională, ci un prag regional condiționat de rezultatele B. Nu extrapolăm mecanic la întreaga țară. B și C presupun în medie maximum 100 de elevi cu acces direct per școală, nu toți elevii. Linia de evaluare independentă B trebuie să acopere inclusiv școlile de comparație; suficiența ei rămâne de verificat. Managementul B (50.000 EUR/18 luni, aproximativ 2.778 EUR/lună) și resursele administrative deja existente trebuie validate înainte de lansare. C include evaluarea în anul de operare; urmărirea ulterioară necesită buget separat dacă evaluatorul o cere. Bursele de mobilitate, cazarea și revenirea profesională din celelalte rute ale diasporei nu sunt incluse în bugetul de bază. Tarifele sunt ipoteze de lucru, nu oferte verificate.
 
 ### Ipoteze de cost, exprimate transparent
 
@@ -140,8 +138,8 @@ Ministerul trebuie să bugeteze, înainte de extindere, costurile recurente ale 
 |---|---|---|
 | Ianuarie–iunie 2027 | Inventar PNRR, diagnoză, consultarea pieței, analiza de impact, selecție transparentă și protocol de evaluare | Minister, școli, universități, responsabili de protecția datelor |
 | Septembrie 2027–februarie 2028 | A: fezabilitate, formare profesori; verificarea disponibilității reale de mentori și a protecției minorilor | Consorțiul regional; evaluator independent |
-| 2028–2029, 18 luni | B: 12 luni intervenție și 6 luni urmărire; accesul elevilor numai după aprobarea condițiilor de siguranță | Școli, universități, mentori; evaluator independent |
-| 2030 | C doar dacă probele susțin extinderea și există buget recurent; altfel revizuire sau oprire | Minister, evaluator și autoritățile bugetare |
+| Septembrie 2028–februarie 2030 (18 luni) | B: 12 luni intervenție și 6 luni urmărire; accesul elevilor numai după aprobarea condițiilor de siguranță | Școli, universități, mentori; evaluator independent |
+| 2030 | Analiză și decizie în martie–iunie; C cel mai devreme în septembrie 2030, cu 12 luni de operare până în august 2031, numai dacă dovezile și bugetul recurent justifică extinderea; altfel revizuire sau oprire | Minister, evaluator și autoritățile bugetare |
 
 Școlile participante trebuie să includă comunități rurale și dezavantajate, fără a le selecta doar pe cele mai bune sau mai dotate. Propunem o randomizare la nivel de școală, stratificată în funcție de mediu, nivel și vulnerabilitate, între școlile eligibile care acceptă participarea; controlul își păstrează serviciile curente și poate intra ulterior. Compararea înainte/după fără grup de control nu este suficientă. Dacă randomizarea nu este fezabilă, un design cu școli comparabile și evaluare transparentă a diferențelor inițiale este o alternativă mai slabă.
 
@@ -168,7 +166,7 @@ Selectăm prin procedură transparentă cel mult unul sau două medii controlate
 
 Propunerea noastră este să se înceapă cu o etapă mică, de fezabilitate, în zece școli, după inventarierea resurselor deja finanțate. Dacă timpul protejat, mentoratul și protecția datelor funcționează, trecem la evaluarea comparativă; dacă temelia educațională se deteriorează, nu extindem. Acesta este testul care face diferența dintre modernizare și o nouă rundă de achiziții.
 
-Universitățile au un rol aici ca parteneri de formare și cercetare. Evoluția, finanțarea, internaționalizarea și clasamentele lor vor fi tratate distinct într-o analiză ulterioară.
+Universitățile au un rol aici ca parteneri de formare și cercetare. Evoluția, finanțarea, internaționalizarea și clasamentele lor sunt tratate distinct în partea a VI-a.
 
 ## Bibliografie și referințe
 

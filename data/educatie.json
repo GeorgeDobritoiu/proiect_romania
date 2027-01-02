@@ -3,7 +3,7 @@
     "path": "/proiecte/olimpici-matematica-1959-1989",
     "part": "Partea I · 1959–1989",
     "title": "O generație între România și lume",
-    "summary": "30 de ediții, 152 de medalii: cum se pregăteau copiii înainte de Revoluție și ce au devenit olimpicii.",
+    "summary": "30 de ediții, 152 de medalii: pregătirea elevilor înainte de Revoluție și opt trasee profesionale documentate.",
     "link_label": "Citește partea I →",
     "cover_html": "<a class=\"olympiad-series-cover\" href=\"/proiecte/olimpici-matematica-1959-1989\" aria-label=\"Citește partea I, 1959–1989\"><img src=\"/assets/img/olimpici-matematica-1959-1989-v2.png\" alt=\"152 de medalii: 28 de aur, 61 de argint și 63 de bronz, în 1959–1989.\" width=\"1200\" height=\"630\" loading=\"lazy\" decoding=\"async\"></a>"
   },
@@ -29,7 +29,7 @@
     "title": "Profesorul și școala românească",
     "summary": "Statutul profesorilor, titularizarea, diferențele rural–urban și pedagogia digitală în România.",
     "link_label": "Citește partea a IV-a →",
-    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/profesorul-si-scoala-romaneasca-1969-2026\" aria-label=\"Citește partea a IV-a: Profesorul și școala românească\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">PROFESORUL ROMÂN · TALIS 2024</span><span class=\"pisa-metric-value\">46%</span><span class=\"pisa-metric-description\">dintre profesorii de gimnaziu declară că au folosit AI</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>36%</strong> media OCDE</span><span><strong>98.018</strong> formați prin PNRR</span></div><span class=\"pisa-metric-source\">Surse: OCDE TALIS 2024 · Comisia Europeană, 2026</span></div></a>"
+    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/profesorul-si-scoala-romaneasca-1969-2026\" aria-label=\"Citește partea a IV-a: Profesorul și școala românească\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">PROFESORUL ROMÂN · TALIS 2024 ȘI PNRR</span><span class=\"pisa-metric-value\">46%</span><span class=\"pisa-metric-description\">dintre profesorii de gimnaziu declară că au folosit AI</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>36%</strong> media OCDE</span><span><strong>98.018</strong> participanți la formarea în pedagogie digitală (PNRR)</span></div><span class=\"pisa-metric-source\">Surse: OCDE TALIS 2024 · Comisia Europeană, 2026</span></div></a>"
   },
   {
     "path": "/proiecte/scoala-romaneasca-2030-ai-diaspora-si-reforma",
@@ -45,7 +45,7 @@
     "title": "Universitățile României",
     "summary": "Expansiunea de după Revoluție, universitățile private, bacalaureatul, finanțarea, utilitatea diplomelor și clasamentele internaționale.",
     "link_label": "Citește partea a VI-a →",
-    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/universitatile-romaniei-1990-2026\" aria-label=\"Citește partea a VI-a: Universitățile României\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">STUDII TERȚIARE · EUROSTAT 2025</span><span class=\"pisa-metric-value\">≈23%</span><span class=\"pisa-metric-description\">dintre tinerii de 25–34 de ani din România au studii terțiare</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>44,8%</strong> media UE</span><span><strong>45%</strong> ținta UE 2030</span></div><span class=\"pisa-metric-source\">Sursa: Eurostat · valoare națională rotunjită</span></div></a>"
+    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/universitatile-romaniei-1990-2026\" aria-label=\"Citește partea a VI-a: Universitățile României\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">STUDII TERȚIARE · EUROSTAT 2025</span><span class=\"pisa-metric-value\">23,0%</span><span class=\"pisa-metric-description\">dintre tinerii de 25–34 de ani din România au studii terțiare</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>44,8%</strong> media UE</span><span><strong>45%</strong> ținta UE 2030</span></div><span class=\"pisa-metric-source\">Sursa: Eurostat · ISCED 5–8, 2025</span></div></a>"
   },
   {
     "path": "/proiecte/masterat-doctorat-romania-1990-2026",
@@ -53,6 +53,6 @@
     "title": "Masteratul și doctoratul în România",
     "summary": "Masterat, doctorat, finanțare, abandon și cariere: de la reforma Bologna la cercetarea românească de astăzi.",
     "link_label": "Citește partea a VII-a →",
-    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/masterat-doctorat-romania-1990-2026\" aria-label=\"Citește partea a VII-a: Masteratul și doctoratul în România\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">STUDII AVANSATE · 2024–2025</span><span class=\"pisa-metric-value\">20.773</span><span class=\"pisa-metric-description\">doctoranzi în România</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>112.039</strong> masteranzi</span><span><strong>98,7%</strong> doctoranzi la stat</span></div><span class=\"pisa-metric-source\">Sursa: MEC / INS · tabelul 19, fără postdoctorat</span></div></a>"
+    "cover_html": "<a class=\"olympiad-series-cover pisa-card-cover\" href=\"/proiecte/masterat-doctorat-romania-1990-2026\" aria-label=\"Citește partea a VII-a: Masteratul și doctoratul în România\"><div class=\"pisa-metric-cover education-metric\"><span class=\"pisa-metric-top\">STUDII AVANSATE · 2024–2025</span><span class=\"pisa-metric-value\">20.773</span><span class=\"pisa-metric-description\">doctoranzi în România</span><div class=\"pisa-metric-row education-metric-row\"><span><strong>112.039</strong> masteranzi</span><span><strong>98,7%</strong> doctoranzi la stat</span></div><span class=\"pisa-metric-source\">Sursa: MEC / INS · tabelele 14 și 19, doctorat fără postdoctorat</span></div></a>"
   }
 ]

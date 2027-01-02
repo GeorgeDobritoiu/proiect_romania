@@ -36,7 +36,7 @@ Surse: [Robert D. Reisz, *Hochschulpolitik und Hochschulentwicklung in Rumänien
 
 **Precizare pentru anii 1990–1995.** Primele cinci rânduri folosesc datele istorice publicate de Reisz în mii de studenți, transformate în persoane și marcate ca aproximative (totaluri calculate prin însumare). Ele documentează inclusiv instituții private dinaintea consolidării acreditării. Cifrele nu sunt echivalente cu o serie oficială completă a programelor de licență. Teixeira și Amaral, citând Sadlak (1994), confirmă circa 11.000 de studenți la privat în 1990/1991 și 34.800 în 1991/1992, dar redau o altă estimare, de 85.000, pentru 1993/1994. Din 1995/1996, folosim seria de licență ARACIS/INS, care are disponibile ambele categorii; Reisz precizează că după 1995 au fost incluse numai instituții autorizate sau acreditate în statistica sa. Prin urmare, diferența dintre efectivele din 1994/1995 și 1995/1996 nu trebuie interpretată automat ca o scădere reală a numărului de studenți. În 1998/1999, 130.054 de studenți, reprezentând 31,9% din totalul la licență, studiau la privat. Sectorul privat era deja o componentă majoră a sistemului înainte de anul 2000.
 
-În 2007/2008 se ajunsese la peste 900.000 de studenți la licență. Din 2007/2008 până în 2017/2018, numărul studenților la licență a scăzut cu circa 55%; în 2024/2025 ajunsese la 432.907. Sectorul privat a cunoscut o contracție deosebit de puternică. Definițiile istorice trebuie totuși reconciliate. **Toate ciclurile, separat:** CNFIS raporta 1.029.855 de studenți în 2007/2008, MEC 538.871 în 2017/2018 și 568.608 în 2024/2025. Comunicatul INS pentru 2025/2026 indica aproximativ 580.900 de studenți în agregat. Aceste valori includ alte cicluri; nu le comparăm cu seria licenței. [CNFIS, raport public 2013, tabelul 1.1](https://www.cnfis.ro/wp-content/uploads/2014/11/CNFIS-Raport-public2013-2014-08-04_en_ultim.pdf).
+În 2007/2008 se ajunsese la peste 900.000 de studenți la licență. Din 2007/2008 până în 2017/2018, numărul studenților la licență a scăzut cu circa 55%; în 2024/2025 ajunsese la 432.907. Sectorul privat a cunoscut o contracție deosebit de puternică. Definițiile istorice trebuie totuși reconciliate. **Toate ciclurile, separat:** CNFIS raporta 1.029.855 de studenți în 2007/2008, MEC 538.871 în 2017/2018 și 568.608 în 2024/2025. Comunicatul INS pentru 2025/2026 indica aproximativ 580.900 de studenți în agregat. Aceste valori includ și alte cicluri sau programe; nu le comparăm cu seria licenței. În 2024/2025, totalul MEC de 568.608 include 432.907 la licență, 112.039 la masterat, 20.773 la doctorat, 50 în programe postdoctorale și 2.839 în alte programe postuniversitare. Cele trei cicluri însumează 565.719; diferența de 2.889 provine din ultimele două categorii. [CNFIS, raport public 2013, tabelul 1.1](https://www.cnfis.ro/wp-content/uploads/2014/11/CNFIS-Raport-public2013-2014-08-04_en_ultim.pdf).
 
 În seria instituțională distinctă a Băncii Mondiale, numărul instituțiilor crește de la 40 în 1990/1991 la 126 în 2001/2002, apoi scade la 93 în 2018/2019. Raportul Reisz folosește o altă acoperire și identifică deja 17 instituții private în 1990/1991; cele două surse nu sunt direct comparabile. Extinderea a oferit unor generații întregi o șansă pe care părinții lor nu o avuseseră. Dar a pus și o presiune considerabilă asupra personalului, infrastructurii și mecanismelor de asigurare a calității. Scăderea ulterioară reflectă, între altele, demografia și întrebări privind relevanța studiilor; nu este dovada că orice universitate privată era slabă sau că simpla reducere a numărului de instituții rezolvă problema.
 
@@ -111,9 +111,9 @@ Introducerea supravegherii video în centrele de examen și înăsprirea sancți
 
 Sursa: [MEC, dosarul statistic BAC, rezultate finale, prima sesiune, sintezele anuale](https://www.edu.ro/sites/default/files/210903%20BAC%20DOSAR%20v1%20Rez_Finale.pdf); totaluri calculate prin însumarea celor două categorii de sex din tabelul ministerului. Ratele nu reprezintă ponderea tuturor absolvenților de liceu.
 
-În 2011 au promovat cu 47.036 mai puțini candidați decât în 2010, chiar dacă numărul celor prezenți a crescut. Rata s-a redus cu aproximativ 23,6 puncte procentuale. Universitățile au primit semnalul că nu se mai pot baza pe același flux de absolvenți eligibili pentru admitere.
+În 2011 au promovat cu 47.036 mai puțini candidați decât în 2010, chiar dacă numărul celor prezenți a crescut. Rata s-a redus cu aproximativ 23,6 puncte procentuale. Numărul candidaților care au promovat și au devenit eligibili pentru admitere a scăzut, fără ca acest tabel să măsoare înscrierea lor ulterioară la facultate.
 
-Nu este doar o coincidență în calendar. Studiul semnat de Oana Borcan, Mikael Lindahl și Andreea Mitrut, publicat în 2017 în *American Economic Journal: Economic Policy*, analizează empiric măsurile antifraudă și confirmă reducerea posibilității de fraudare prin monitorizare și sancțiuni credibile. El arată totodată că, odată cu reducerea fraudei, diferențele de performanță între elevii săraci și ceilalți s-au adâncit, cu efecte asupra accesului celor dezavantajați la universități de elită. Aceasta nu este o justificare pentru tolerarea fraudei, ci pentru intervenția mai devreme în pregătirea elevilor. Studiul nu estimează ce procent din scăderea totală a studenților privați este imputabil camerelor.
+Pentru efectul asupra examenului există dovezi empirice. Studiul semnat de Oana Borcan, Mikael Lindahl și Andreea Mitrut, publicat în 2017 în *American Economic Journal: Economic Policy*, analizează empiric măsurile antifraudă și confirmă reducerea posibilității de fraudare prin monitorizare și sancțiuni credibile. El arată totodată că, odată cu reducerea fraudei, diferențele de performanță între elevii săraci și ceilalți s-au adâncit, cu efecte asupra accesului celor dezavantajați la universități de elită. Aceasta nu este o justificare pentru tolerarea fraudei, ci pentru intervenția mai devreme în pregătirea elevilor. Studiul nu estimează ce procent din scăderea totală a studenților privați este imputabil camerelor.
 
 [Studiul academic, DOI 10.1257/pol.20150074](https://pubs.aeaweb.org/doi/10.1257/pol.20150074).
 
@@ -135,11 +135,11 @@ Tabelul arată trei lucruri:
 
 1. **Contracția precedă 2011.** Studenții din anul I în sectorul privat au scăzut cu aproximativ 61,5% între 2008/2009 și 2010/2011. În același timp, reglementarea mai strictă a unor programe, criza economică, demografia și schimbările structurii studiilor trebuie analizate ca factori concomitenți. CNFIS semnalează explicit scurtarea multor programe de licență prin reformele Bologna, cu efecte asupra efectivelor în 2008–2009, diferită de scăderea înmatriculărilor din anul I.
 2. **Declinul a continuat după bacalaureatul din 2011.** În 2011/2012, studenții din anul I la privat au scăzut cu 35,2% față de anul anterior, iar la stat cu taxă cu 23,6%. Ritmul privatului era mai rapid decât în 2010/2011 (−20,2%), dar mai lent decât în 2009/2010 (−51,8%); la stat cu taxă, ritmul a încetinit față de anul anterior (−27,0%). Locurile publice bugetate ocupate de studenții din anul I au rămas aproape constante (−0,6%). Aceste variații descriptive nu izolează efectul bacalaureatului.
-3. **Nu doar sectorul privat a fost afectat.** Între 2007/2008 și 2013/2014, totalul celor care începuseră licența în cele trei categorii a scăzut cu aproximativ 55%. Competiția pentru studenții plătitori a devenit mult mai intensă.
+3. **Nu doar sectorul privat a fost afectat.** Între 2007/2008 și 2013/2014, totalul studenților înscriși în anul I la licență în cele trei categorii a scăzut cu aproximativ 55%. Competiția pentru studenții plătitori a devenit mult mai intensă.
 
 La nivelul efectivelor private de licență, nu doar al celor nou intrați, CNFIS raporta 410.859 în 2008/2009, 239.938 în 2010/2011 și 140.388 în 2011/2012. În 2008/2009, 214.880 erau la distanță, față de 20.164 în 2009/2010. Scăderea înregistrată la forma la distanță a precedat camerele video, dar în același an celelalte forme de studiu au crescut cumulat cu 106.194, iar totalul privat a scăzut cu 88.522. Sursa nu arată cât din schimbare reflectă transferuri sau reclasificare. Atenție: în raportul CNFIS 2013, totalul privat din tabelul 1.1 pentru 2007/2008 diferă de cel din tabelul 1.3; aici utilizăm tabelul 1.3 pentru seria pe forme de studiu. Vezi [CNFIS, tabelul 1.3](https://www.cnfis.ro/wp-content/uploads/2014/11/CNFIS-Raport-public2013-2014-08-04_en_ultim.pdf).
 
-Cele două serii — BAC și înscrieri universitare — nu pot fi legate individual doar prin totaluri: universitățile înscriu și absolvenți ai promoțiilor anterioare, candidați din sesiunea a doua și studenți internaționali. Pentru a măsura contribuția exactă a fiecărui factor ar fi necesare date administrative longitudinale anonimizate. Putem susține că măsurile antifraudă au redus accesul prin promovarea BAC și că șocul a coincis cu continuarea declinului înscrierilor. Nu putem atribui întregul declin camerelor video.
+Cele două serii — BAC și înscrieri universitare — nu pot fi legate individual doar prin totaluri: universitățile înscriu și absolvenți ai promoțiilor anterioare, candidați din sesiunea a doua și studenți internaționali. Pentru a măsura contribuția exactă a fiecărui factor ar fi necesare date administrative longitudinale anonimizate. Scăderea înscrierilor în anul I, începută înainte de 2011, a continuat odată cu reducerea numărului de absolvenți eligibili și s-a concentrat în segmentele cu taxă și privat. Cifrele descriptive nu izolează efectul bacalaureatului, iar studiul citat nu estimează efectul asupra înscrierilor universitare totale.
 
 ### 1.3. Sectorul privat astăzi: o piață mult mai mică, dar eterogenă
 
@@ -185,6 +185,8 @@ Astăzi statul continuă să finanțeze multe locuri. Regula este că statul fin
 | Ianuarie 2025, toate ciclurile, 46 instituții raportate | 487.360 | 168.651 | 34,6% |
 | Ianuarie 2026, toate ciclurile, 45 instituții raportate | 495.484 | 168.820 | 34,1% |
 | Ianuarie 2026, licență, aceleași 45 instituții | 368.914 | 129.471 | 35,1% |
+
+Raportul CNFIS 2013 consemnează 461.314 studenți la stat în 2013/14, iar raportul 2015 (tabelul 3.1, 1 ianuarie 2014) indică 461.582, păstrând 174.282 cu taxă. Păstrăm valoarea seriei istorice din raportul 2013 și marcăm diferența. [CNFIS, raport 2015](https://www.cnfis.ro/wp-content/uploads/2013/02/Raport_Public_CNFIS-2015.pdf#page=67).
 
 Surse: [CNFIS, raport 2013](https://www.cnfis.ro/wp-content/uploads/2014/11/CNFIS-Raport-public2013-2014-08-04_en_ultim.pdf); [CNFIS, situația pe forme de finanțare, octombrie 2024](https://www.cnfis.ro/wp-content/uploads/2025/06/SF_LMD-BT-oct.2024_site.pdf); [CNFIS, ianuarie 2025](https://www.cnfis.ro/wp-content/uploads/2026/08/SF_LMD-BT-ian2025_site.pdf); [CNFIS, ianuarie 2026](https://www.cnfis.ro/wp-content/uploads/2026/11/SF_LMD-1ian2026_aprilie_buget-taxa-site.pdf). Perimetrele și momentele raportării nu sunt identice, deci valorile nu trebuie tratate ca o serie INS omogenă. Ponderea studenților plătitori nu este ponderea veniturilor provenite din taxe.
 
@@ -238,18 +240,18 @@ Indicatorul Eurostat pentru 2025 măsoară ponderea populației de 25–34 de an
 | Țară / grup | Pondere, aproximativ (%) |
 |---|---:|
 | Uniunea Europeană | 44,8 |
-| Polonia | 45 |
-| Bulgaria | 41 |
-| Slovacia | 36 |
-| Cehia | 35 |
-| Ungaria | 32 |
-| România | 23 |
+| Polonia | 44,5 |
+| Bulgaria | 40,7 |
+| Slovacia | 36,1 |
+| Cehia | 35,8 |
+| Ungaria | 32,5 |
+| România | 23,0 |
 
-Valorile naționale sunt rotunjite conform graficului Eurostat; ținta UE pentru 2030 este 45%. [Eurostat, SDG 4 – educație de calitate](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/63330.pdf#page=14); [Eurostat, evoluția UE 2005–2025](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260903-1).
+Valorile sunt cele publicate cu o zecimală în [Eurostat, Policy indicators for educational attainment, figura 5](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/32198.pdf#page=6) (2025); ținta UE pentru 2030 este 45%. [Eurostat, SDG 4 – educație de calitate](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/63330.pdf#page=14); [Eurostat, evoluția UE 2005–2025](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260903-1).
 
 România se află la aproximativ 22 de puncte procentuale sub media UE. Mai mult, graficul Eurostat arată că ponderea a scăzut de la aproximativ 25% în 2019 la 23% în 2025 (există o ruptură metodologică în 2021, deci interpretarea variației cere prudență).
 
-Datele OECD adaugă o nuanță importantă: la licență, 62% dintre studenții din anul I din cohorta analizată în ediția 2025 au finalizat studiile în durata teoretică, față de 43% în media OECD. Însă după trei ani suplimentari raportul era 66% la noi, respectiv 70% în OECD. Abandonul după primul an era 21%, comparativ cu 13%. Nu trebuie confundate rata absolvirii unei cohorte universitare și ponderea populației tinere cu diplomă.
+Datele OECD adaugă o nuanță importantă: la licență, 62% dintre studenții din anul I din cohorta analizată în ediția 2025 au finalizat studiile în durata teoretică, față de 43% în media OECD. Însă după trei ani suplimentari raportul era 66% la noi, respectiv 70% în OECD. Abandonul după primul an era 21%, comparativ cu 13%. 34% nu finalizaseră licența la trei ani după durata teoretică; aceasta nu este o rată de abandon definitiv și nu se compară direct cu ratele cohortei din 2015 citate la secțiunea 1.4, care au alt orizont și altă definiție. Nu trebuie confundate rata absolvirii unei cohorte universitare și ponderea populației tinere cu diplomă.
 
 Problema este dublă: o parte prea mare a tinerilor nu ajunge la facultate, iar o parte dintre cei care intră nu reușesc să termine. Costurile de trai, pregătirea anterioară, lipsa orientării profesionale, distanța față de centre universitare și obligațiile familiale pot contribui. Abandonul nu este în mod necesar o dovadă de lipsă de talent.
 
