@@ -368,7 +368,9 @@ Ce se întâmplă după liceu este o altă parte a poveștii. Vom analiza separa
 
 ---
 
-## Surse și metodologie
+**Citește și:** [Olimpicii români la matematică, 1959–1989](https://proiectromania.ro/proiecte/olimpici-matematica-1959-1989) · [Olimpicii români la matematică, 1990–2026](https://proiectromania.ro/proiecte/olimpici-matematica-1990-2026).
+
+## Bibliografie și referințe
 
 [1] [OCDE — PISA 2025 Results (Volume I), Romania: country note](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/romania_2b6e8684-en.html) — rezultate, evoluție, competențe, eșantion, statut socioeconomic și atitudini.  
 [2] [OCDE — PISA 2025 Results (Volume I), raport integral](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/73451bc5-en.pdf) — tabelul I.1, paginile tipărite 28–29, comparații internaționale.  
@@ -415,5 +417,3 @@ Ce se întâmplă după liceu este o altă parte a poveștii. Vom analiza separa
 [37] [Edupedu — Ratele de participare TIMSS 2023 și răspunsurile IEA și Universității din București](https://www.edupedu.ro/exclusiv-romania-a-avut-rate-de-participare-sub-limitele-acceptabile-la-timss-2023-singurul-studiu-international-care-a-semnalat-performante-bune-pentru-elevii-romani-de-clasa-a-iv/) — reproduce datele tehnice ale studiului, pentru care accesul direct la fișierele IEA nu a putut fi confirmat în documentarea noastră.
 
 Datele au fost consultate în 29–30 decembrie 2026. Procentele și scorurile PISA sunt estimări pentru populațiile reprezentate de eșantioane; diferențele între estimări rotunjite pot diferi marginal de variațiile calculate de OCDE pe valori nerotunjite. PISA nu acoperă automat întreaga populație de 15 ani. Afirmațiile despre semnificația statistică a tendințelor sunt cele ale OCDE; comparațiile descriptive din tabele nu constituie teste suplimentare. Recomandările din secțiunea 10 sunt propuneri editoriale ale Proiect România, nu constatări cauzale ale PISA. Documentarea editorială a fost confruntată cu analize independente ale modelelor Claude și Gemini; afirmațiile din articol sunt păstrate numai în măsura în care au fost verificate în sursele indicate.
-
-**Citește și:** [Olimpicii români la matematică, 1959–1989](https://proiectromania.ro/proiecte/olimpici-matematica-1959-1989) · [Olimpicii români la matematică, 1990–2026](https://proiectromania.ro/proiecte/olimpici-matematica-1990-2026).

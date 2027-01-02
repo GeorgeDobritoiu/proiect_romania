@@ -170,7 +170,7 @@ Propunerea noastră este să se înceapă cu o etapă mică, de fezabilitate, î
 
 Universitățile au un rol aici ca parteneri de formare și cercetare. Evoluția, finanțarea, internaționalizarea și clasamentele lor vor fi tratate distinct într-o analiză ulterioară.
 
-## Surse și metodologie
+## Bibliografie și referințe
 
 [1] [OCDE, PISA 2025 România](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i-country-notes_88d1164e/romania_55a88511/2b6e8684-en.pdf) — context, rezultate și utilizare AI.
 [2] [OCDE, TALIS 2024 România](https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/romania_6824bac7-en.html).
@@ -188,5 +188,8 @@ Universitățile au un rol aici ca parteneri de formare și cercetare. Evoluția
 [14] [Regulamentul (UE) 2024/1689 privind inteligența artificială](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), art. 4–5 și anexa III.
 [15] [Regulamentul (UE) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj), inclusiv art. 5, 6, 28, 32 și 35.
 [16] [Comisia Europeană, orientări etice pentru utilizarea AI și a datelor în predare și învățare](https://education.ec.europa.eu/focus-topics/digital-education/action-plan/action-6).
+
+[17] [OUG nr. 72/2026 — Monitorul Oficial, PDF integral, p. 9 (copie SN PPC)](https://snppc.ro/uploads/blog/upload/oug-72-2026.pdf#page=9).
+[18] [OUG nr. 72/2026 — a doua copie PDF (Acta Diurna)](https://actadiurna.ro/api/mof/files/1080/2026#page=9).
 
 Documentat la 30 decembrie 2026. Programul, tarifele, calendarul, pragurile și estimările sunt propuneri editoriale, nu măsuri adoptate sau finanțări aprobate. Pentru documentare și colectarea informațiilor au fost utilizate ChatGPT, Claude și Gemini, ca instrumente de sprijin. Constatările factuale se bazează pe sursele documentare indicate în bibliografie. Cifrele bugetului au fost recalculate din unitățile explicit enumerate. Înainte de implementare sunt obligatorii consultarea școlilor, verificarea legală, proiectarea statistică, inventarul resurselor și estimarea de piață.

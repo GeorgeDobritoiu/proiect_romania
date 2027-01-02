@@ -132,6 +132,19 @@ Acest articol fixează bilanțul documentabil la 30 decembrie 2026, nu o serie a
 
 Masteratul și doctoratul au sens dacă produc competențe, contribuții originale și beneficii pentru societate. Valoarea lor nu este măsurată doar în numărul diplomelor, iar valoarea cercetătorului nu poate fi dedusă din scandalurile care au înconjurat alți absolvenți. România are nevoie de universități care pot forma, finanța și păstra oameni capabili să producă și să aplice cunoaștere. Separat vom cerceta cum au putut fi compromise standardele doctorale și ce reforme ar putea restabili încrederea, tocmai în interesul celor care au muncit ani pentru titlul lor.
 
-## Surse și metodologie
+## Bibliografie și referințe
+
+[1] [MEC, Raport 2024–2025, tabelele 14 și 19](https://edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/div/Rapoarte_sistem/Raport_Stare_invatamant_superior_2024-2025.pdf).
+[2] [CNRED – sistemul de educație din România](https://cnred.edu.ro/sistemul-de-educatie-din-romania/).
+[3] [Ministerul Educației – masterat](https://edu.ro/studii-masterat).
+[4] [Ministerul Educației — studii postuniversitare](https://edu.ro/studii-postuniversitare).
+[5] [Ministerul Educației — studii de doctorat, Ordinul 3020/2024 și actualizări](https://www.edu.ro/studii-doctorat).
+[6] [CNRED, sistemul anterior anului 2023](https://cnred.edu.ro/sistem-educatie-romania-anterior-2023/).
+[7] [CNFIS, Raport public 2015, tabelul 3.1, p. 67](https://www.cnfis.ro/wp-content/uploads/2013/02/Raport_Public_CNFIS-2015.pdf#page=67).
+[8] [CNFIS, Raport public 2015, tabelul 3.1 — versiunea online](https://www.cnfis.ro/wp-content/uploads/flipbook/files/basic-html/page67.html).
+[9] [UEFISCDI, Abandonul în învățământul superior, pp. 94–100](https://pocu-intl.uefiscdi.ro/images/Rezultate/A1.2_Studiu_abandon%20universitar_format_edit.pdf).
+[10] [UEFISCDI, EUROGRADUATE 2022 – raport național](https://uefiscdi.gov.ro/resource-869003-20240415_Raport-national.pdf).
+[11] [Eurostat, Key figures on Europe 2026, p. 57](https://ec.europa.eu/eurostat/documents/15216629/23964567/KS-01-26-035-EN-N.pdf/f922271a-da8c-3d8e-30a0-daa5843b6a75?t=1783516860702&version=2.1#page=59).
+[12] [Eurostat din 8 decembrie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-1).
 
 Sursele primare și rapoartele sunt legate direct în text: CNRED și MEC (terminologie, reguli); CNFIS, Raport public 2015, tabel 3.1 (stocuri în instituții de stat); MEC/INS, Raport 2024–2025, tabelele 14, 19 și 25 și secțiunile de absolvenți (stocuri și fluxuri); UEFISCDI (abandon și EUROGRADUATE); Eurostat (cheltuieli de cercetare). Proiect România a utilizat ChatGPT, Claude și Gemini ca instrumente de documentare și verificare editorială; niciun răspuns AI nu constituie sursă statistică ori juridică. Sursele publice au prioritate, iar lacunele și propunerile sunt marcate distinct. Corecții și completări: [contact](/contact).

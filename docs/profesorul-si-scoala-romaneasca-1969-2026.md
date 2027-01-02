@@ -152,7 +152,7 @@ Proiect România propune solicitarea unor informații publice agregate (fără i
 
 Aceste întrebări nu reprezintă o acuzație. Ele sunt punctele de plecare ale unui audit de eficacitate. România are cadre didactice cu experiență, programe de formare, infrastructură finanțată și oameni cu experiență internațională. În articolul următor discutăm cum să punem aceste resurse în slujba elevilor, fără a transforma digitalizarea într-o achiziție suplimentară de tehnologie și fără a substitui învățarea de bază.
 
-## Surse și metodologie
+## Bibliografie și referințe
 
 [1] [Legea nr. 6/1969 privind Statutul personalului didactic](https://lexapp.ro/legislatie/legea-6-1969/) — art. 13–17, 83, 86–87 și 233, text istoric.
 [2] [Mihai Albotă, Istoria învățământului tulcean](https://tulcealibrary.ro/wp-content/uploads/2017/02/Albota-Istoria-invatamantului.pdf#page=77) — date locale.
@@ -180,5 +180,11 @@ Aceste întrebări nu reprezintă o acuzație. Ele sunt punctele de plecare ale 
 [24] [Ministerul Educației, recunoașterea formării inițiale pentru profesia didactică dobândită în străinătate](https://www.edu.ro/recunoastere_profesie_didactica_preuniversitar).
 [25] [UEFISCDI, Proiecte de mobilitate pentru cercetători cu experiență din diaspora (MCD)](https://uefiscdi.gov.ro/proiecte-de-mobilitate-pentru-cercetatori-cu-experienta-din-diaspora-mcd).
 [26] [Ministerul Cercetării, PNRR C9.I8 — informații pentru cercetătorii din străinătate](https://www.mcid.gov.ro/wp-content/uploads/2023/07/I8-Frequently-Asked-Questions.pdf).
+
+[27] [Monitorul Oficial](https://monitoruloficial.ro/).
+[28] [Portalul Legislativ](https://legislatie.just.ro/).
+[29] [Edupedu, 31 decembrie 2026 (cu reproducerea extrasului publicat)](https://www.edupedu.ro/breaking-titularizarea-2027-si-concursurile-pentru-posturile-didactice-de-predare-nu-vor-fi-blocate-guvernul-a-corectat-in-ultima-zi-din-an-ordonanta-trenulet-inainte-sa-fie-publicata-in-monitorul/).
+[30] [OUG nr. 72/2026 — Monitorul Oficial, PDF integral, p. 9 (copie SN PPC)](https://snppc.ro/uploads/blog/upload/oug-72-2026.pdf#page=9).
+[31] [OUG nr. 72/2026 — a doua copie PDF (Acta Diurna)](https://actadiurna.ro/api/mof/files/1080/2026#page=9).
 
 Data documentării: 30 decembrie 2026. Seriile și numitorii sunt păstrați separați; raportarea administrativă nu este echivalentă cu evaluarea efectelor asupra învățării. Analiză bazată pe sursele indicate, cu contra-audituri editoriale asistate de Claude și Gemini; datele factuale sunt preluate din documentele verificabile, nu din răspunsurile modelelor.

@@ -468,6 +468,83 @@ Aceasta este prima ediție a analizei universitare, nu un verdict definitiv. Pen
 
 Vom cere date istorice agregate, definițiile indicatorilor și accesul la studiile de inserție disponibile; vom solicita și CNFIS informații despre seriile din anul I și finanțare. Exemplele nominale de controverse istorice vor fi tratate separat, după documentare suplimentară și solicitarea de puncte de vedere. Vom urmări răspunsurile, inclusiv eventualele limite sau absențe ale datelor, și vom actualiza în cursul anului 2027 această pagină, cu surse și data fiecărei actualizări. Instituțiile menționate și cititorii sunt invitați să transmită precizări, documente, corecții sau solicitări de drept la replică prin [pagina de contact](/contact); rectificările verificate vor fi consemnate cu dată pe această pagină.
 
-## Notă privind sursele și metodologia
+## Bibliografie și referințe
+
+[1] [Eurostat, SDG 4 – educație de calitate](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/63330.pdf#page=14).
+[2] [Robert D. Reisz, Hochschulpolitik und Hochschulentwicklung in Rumänien zwischen 1990 und 2000 (HoF, 2003), p. 35, secțiunea 7](https://www.hof.uni-halle.de/dateien/ab_1_2003.pdf#page=34).
+[3] [Teixeira și Amaral, Private Higher Education and Diversity (2001), tabelul 3, p. 372](https://www.academia.edu/7532549/Private_Higher_Education_and_Diversity_An_Exploratory_Survey).
+[4] [ARACIS, Geneza și evoluția învățământului superior (2018), tabelul 5.5](https://www.aracis.ro/wp-content/uploads/2019/08/Geneza_si_evolutia_invatamantului_superior_din_Romania_2018.pdf#page=353).
+[5] [Banca Mondială, raport privind evaluarea învățământului superior, tabelul 3, date INS](https://documents1.worldbank.org/curated/en/369571629868167787/pdf/Output-3-2-Final-Recommendation-for-the-Methodology-for-External-Assessment-of-Higher-Education-Institutions-and-Associated-Management-Instruments-Main-Document.pdf#page=19).
+[6] [MEC — Raportul privind starea învățământului superior 2024–2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/div/Rapoarte_sistem/Raport_Stare_invatamant_superior_2024-2025.pdf).
+[7] [AGERPRES, comunicatul INS din 30 iunie 2026](https://agerpres.ro/2026/06/30/populatia-scolara-din-sistemul-national-de-educatie-a-fost-de-3-5-milioane-de-elevi-si-studenti-in-a--1571577).
+[8] [CNFIS, raport 2013](https://www.cnfis.ro/wp-content/uploads/2014/11/CNFIS-Raport-public2013-2014-08-04_en_ultim.pdf).
+[9] [Consiliul Europei, Youth Policy in Romania, 2000, p. 31–32](https://rm.coe.int/youth-policy-in-romania-international-review/16806cc445#page=32).
+[10] [OECD, Reviews of National Policies for Education: Romania 2000, p. 130, tabelul 6](https://www.oecd.org/content/dam/oecd/en/publications/reports/2000/05/reviews-of-national-policies-for-education-romania-2000_g1ghg944/9789264181731-en.pdf).
+[11] [Legea nr. 46/1996, art. 26](https://legislatie.juridice.ro/act/a809d9a09340).
+[12] [MApN, Legea nr. 395/2005 și suspendarea serviciului obligatoriu](https://www.mapn.ro/cpresa/16982_masuri-privind-cresterea-atractivitatii-serviciului-militar-in-calitate-de-rezervist-voluntar).
+[13] [Legea nr. 88/1993, republicată](https://cnred.edu.ro/wp-content/uploads/2024/01/1993-Legea-88-privind-acreditarea-institutiilor-de-invatamant-republicata.pdf).
+[14] [ARACIS – istoricul instituției](https://www.aracis.ro/istoric/).
+[15] [Curtea de Conturi, sinteza auditului performanței, p. 41](https://media.hotnews.ro/media_server1/document-2016-05-4-20974094-0-sinteza-raport-curtea-conturi-despre-starea-invatamantului-superior.pdf#page=42).
+[16] [Curtea de Conturi, graficul 4.7, calcule pe date Eurostat CITE 5–6 (1997)](https://www.portalinvatamant.ro/dbimg/files/starea-invatamantului-romanesc.pdf#page=44).
+[17] [MEC, dosarul statistic BAC, rezultate finale, prima sesiune, sintezele anuale](https://www.edu.ro/sites/default/files/210903%20BAC%20DOSAR%20v1%20Rez_Finale.pdf).
+[18] [Studiul academic, DOI 10.1257/pol.20150074](https://pubs.aeaweb.org/doi/10.1257/pol.20150074).
+[19] [MEC — universități particulare acreditate](https://www.edu.ro/universitati_particulare_acreditate).
+[20] [HG nr. 606/2026](https://edu.ro/sites/default/files/fisiere%20articole/HG_606_2026.pdf).
+[21] [MEC — cadrul aprobat pentru anul universitar 2026/2027](https://www.edu.ro/press_rel_37_2026).
+[22] [Textul OUG nr. 133/2000](https://legislatie.just.ro/Public/DetaliiDocumentAfis/24306).
+[23] [Decizia CCR nr. 165/2004, publicată în Monitorul Oficial nr. 431/2004, care reproduce dispozițiile istorice ale art. 1–2](https://upload.wikimedia.org/wikipedia/commons/1/11/Monitorul_Oficial_al_Rom%C3%A2niei._Partea_I_2004-05-13%2C_nr._431.pdf#page=3).
+[24] [HG nr. 127/1998](https://infodosar.ro/monitorul-oficial/guvernul/224697-hotarare-127-1998).
+[25] [Banca Mondială, studiu privind finanțarea studenților, p. 23](https://documents1.worldbank.org/curated/en/182081468333542882/pdf/462060ESW0ROMA0tudent0Loan0Romanian.pdf).
+[26] [Legea învățământului superior nr. 199/2023, cu modificările art. 9](https://legislatie.just.ro/Public/DetaliiDocument/281827).
+[27] [CNFIS, situația pe forme de finanțare, octombrie 2024](https://www.cnfis.ro/wp-content/uploads/2025/06/SF_LMD-BT-oct.2024_site.pdf).
+[28] [CNFIS, ianuarie 2025](https://www.cnfis.ro/wp-content/uploads/2026/08/SF_LMD-BT-ian2025_site.pdf).
+[29] [CNFIS, ianuarie 2026](https://www.cnfis.ro/wp-content/uploads/2026/11/SF_LMD-1ian2026_aprilie_buget-taxa-site.pdf).
+[30] [FJSC – taxe](https://fjsc.unibuc.ro/taxe/).
+[31] [Universitatea Româno-Americană – taxe și burse](https://www.rau.ro/taxe-de-studii/).
+[32] [CNFIS, raport public 2022, seria finanțării instituționale](https://www.cnfis.ro/wp-content/uploads/2023/10/Raport_public_CNFIS2022.pdf).
+[33] [CNFIS, FI 2023 final](https://www.cnfis.ro/wp-content/uploads/2024/02/FI2023_site.pdf).
+[34] [CNFIS, FI 2024 preliminar](https://www.cnfis.ro/wp-content/uploads/2025/02/FI2024preliminar_site.pdf).
+[35] [CNFIS, FI 2025, propunere din decembrie](https://www.cnfis.ro/wp-content/uploads/2026/08/FI2025_site.pdf).
+[36] [CNFIS, FI 2026, aprilie](https://www.cnfis.ro/wp-content/uploads/2026/11/FI2026aprilie_site.pdf).
+[37] [OMEC nr. 7048/2025](https://www.cnfis.ro/wp-content/uploads/2026/03/OMEC_7048-2025.pdf).
+[38] [CNFIS – finanțarea de bază](https://www.cnfis.ro/finantare/finantarea-de-baza/).
+[39] [CNFIS — finanțarea suplimentară](https://www.cnfis.ro/finantare/finantarea-suplimentara/).
+[40] [OECD – analiza învățământului superior](https://www.oecd.org/en/publications/education-and-skills-in-romania_594cbb5d-en/full-report/tertiary-education-creating-a-more-attractive-relevant-and-accessible-system_033af2a0.html).
+[41] [MEC — comunicat nr. 217/2025](https://www.edu.ro/press_rel_217_2025).
+[42] [Spațiul European al Învățământului Superior – România](https://ehea.info/member/romania/).
+[43] [EHEA — raportul național Bologna 2009](https://ehea.info/Upload/document/members/romania/National_Report_Romania_2009_571940.pdf#page=2).
+[44] [Eurostat, evoluția UE 2005–2025](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260903-1).
+[45] [OECD 2025 – nota de țară](https://www.oecd.org/en/publications/education-at-a-glance-2025_1a3543e2-en/romania_e364188c-en.html).
+[46] [Lungu și colab., Occupational mobility networks of female and male higher education graduates, 2013, p. 38–39](https://store.ectap.ro/articole/888.pdf).
+[47] [Curtea de Conturi, auditul performanței, tabelul 5.6, p. 69](https://www.portalinvatamant.ro/dbimg/files/starea-invatamantului-romanesc.pdf#page=70).
+[48] [Banca Mondială, analiza economiei României, p. 76, par. 166–169](https://documents1.worldbank.org/curated/en/991181468333030934/pdf/746350RO0ESW0P000PUBLIC00Box377382B.pdf#page=101).
+[49] [UEFISCDI, De la universitate la piața muncii (2026), tabelele 4.1 și 7.2, secțiunea 7.2 și anexa cu intervalele de încredere](https://editura.uefiscdi.ro/73-de-la-universitate-la-piata-muncii-studiul-privind-angajabilitatea-absolventilor-de-invatamant-superior-din-romania-2026).
+[50] [UEFISCDI — De la universitate la piața muncii (2026), PDF integral](https://editura.uefiscdi.ro/publicatie-download?publicatieId=73).
+[51] [UEFISCDI — De la universitate la piața muncii (2026), copie PDF Edupedu](https://cdn.edupedu.ro/wp-content/uploads/2026/11/PEO-Angajabilitate-Studiu-CNAAIS-2_compressed.pdf).
+[52] [OECD, Education and Skills in Romania (2025), figura 6.10](https://www.oecd.org/en/publications/education-and-skills-in-romania_594cbb5d-en/full-report/skills-building-the-workforce-for-a-modernising-economy_1faed5e9.html).
+[53] [Eurostat, setul lfsa_eoqgan](https://ec.europa.eu/eurostat/databrowser/view/lfsa_eoqgan__custom_22527959/default/table).
+[54] [Eurostat, 56% of youth in jobs matching their field of education, 18 februarie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260218-1).
+[55] [Eurostat — setul lfso_24match06](https://ec.europa.eu/eurostat/databrowser/view/lfso_24match06/default/table?lang=en).
+[56] [Platforma Angajabilitate a UEFISCDI](https://angajabilitate.uefiscdi.ro/).
+[57] [Descrierea oficială UEFISCDI](https://uefiscdi.gov.ro/platforma-angajabilitate).
+[58] [răspunsul instituției publicat de Edupedu, 22 noiembrie 2026](https://www.edupedu.ro/cati-studenti-in-ce-domenii-si-pe-cati-bani-se-angajeaza-dupa-ce-termina-studiile-la-facultatile-din-romania-situatia-absolventilor-din-ultimul-deceniu-va-fi-prezentata-detaliat-pana-la-mijlocul-anu/).
+[59] [QS World University Rankings — metodologie](https://www.topuniversities.com/world-university-rankings/methodology).
+[60] [Times Higher Education — metodologia clasamentului mondial](https://www.timeshighereducation.com/world-university-rankings/methodology).
+[61] [ShanghaiRanking — metodologia ARWU 2026](https://www.shanghairanking.com/methodology/arwu/2026).
+[62] [QS, raport de țară 2014/2015](https://www.topuniversities.com/system/files/pdf-uploads/ROMANIA.pdf#page=7).
+[63] [profil QS Universitatea din București](https://www.topuniversities.com/universities/university-bucharest).
+[64] [profil QS UBB](https://www.topuniversities.com/universities/babes-bolyai-university).
+[65] [QS, România](https://www.topuniversities.com/world-university-rankings?countries=ro&region=Europe).
+[66] [QS — profil Charles University](https://www.topuniversities.com/universities/charles-university).
+[67] [Times Higher Education World University Rankings 2027](https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking).
+[68] [centralizare Edupedu pentru România](https://www.edupedu.ro/rankingul-global-times-higher-education-2027-trei-universitati-romanesti-in-top-1000-dupa-revirimentul-universitatii-din-bucuresti-trei-sferturi-dintre-cele-22-de-institutii-din-romania-apar-in-ul/).
+[69] [ShanghaiRanking — clasamentul ARWU 2026](https://www.shanghairanking.com/rankings/arwu/2026).
+[70] [TVR, sinteza istorică](https://tvrinfo.ro/romania-fara-nicio-universitate-in-top-1000-mondial-pentru-al-patrulea-an-consecutiv/).
+[71] [ShanghaiRanking – profil UMF Carol Davila](https://www.shanghairanking.com/universities/carol-davila-university-of-medicine-and-pharmacy).
+[72] [Ministerul Educației și Cercetării – metaranking național 2026](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2026/div_IS_2026/Metaranking_2025.pdf#page=1).
+[73] [Eurostat, 8 decembrie 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-1).
+[74] [OECD, Education at a Glance 2026 – Romania](https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/romania_c0f0229d-en.html).
+[75] [UEFISCDI Data Hub – studenți la universitățile de stat](https://datahub.uefiscdi.gov.ro/dashboarduri/studenti.html).
+[76] [Eurostat – baza de date SDG 4](https://ec.europa.eu/eurostat/databrowser/view/sdg_04_20/default/table?lang=en).
 
 Sursele și definițiile indicatorilor sunt indicate lângă fiecare tabel sau afirmație relevantă. Valorile rotunjite, perimetrele diferite și limitele sondajelor sunt precizate în text. Pentru documentare și verificare critică am utilizat și ChatGPT, Claude și Gemini; afirmațiile publicate sunt raportate la sursele citate, nu la autoritatea acestor instrumente.
